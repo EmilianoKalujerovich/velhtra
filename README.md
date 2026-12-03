@@ -13,6 +13,7 @@ js/i18n.js        Textos en español e inglés (selector ES / EN, también con ?
 js/form.js        Formulario "Agendá una demo" (validación y envío)
 js/main.js        Interacciones: menú mobile, máquina de escribir, contadores, spotlight y partículas 3D
 assets/           Logo (SVG y JPG original) y favicon
+assets/video/     Video explicativo (MP4 optimizado para web) y su portada
 ```
 
 ## Verlo localmente
@@ -23,6 +24,11 @@ Abrí `index.html` en el navegador, o levantá un servidor:
 python3 -m http.server 8000
 # http://localhost:8000
 ```
+
+## Video explicativo
+
+El video de la sección "Mirá cómo funciona" se genera con Remotion en un proyecto aparte (`../velhtra-video`).
+Para actualizarlo, renderizá ahí, copiá el MP4 a `assets/video/` y subí el `?v=` del `<source>` en `index.html`.
 
 ## Textos e idiomas
 

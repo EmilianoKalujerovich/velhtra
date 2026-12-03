@@ -36,6 +36,13 @@
       'marquee.label': 'Automatizamos negocios de todos los rubros',
       'marquee.items': ['Abogados', 'Psicólogos', 'Contadores', 'Inmobiliarias', 'Clínicas', 'Odontólogos', 'Gimnasios', 'E‑commerce', 'Escuelas', 'Estudios contables'],
 
+      'video.eyebrow': 'Mirá cómo funciona',
+      'video.title': 'Velhtra, <em>en un minuto.</em>',
+      'video.lead': 'Qué hacemos, cómo trabajamos y qué resultados buscamos para tu negocio.',
+      'video.cta': 'Ver video',
+      'video.play': 'Reproducir video',
+      'video.note': '',
+
       'services.eyebrow': 'Servicios',
       'services.title': 'Todo lo repetitivo, <em>en piloto automático.</em>',
       'services.lead': 'Diseñamos, construimos y mantenemos automatizaciones a medida de cómo trabaja tu negocio.',
@@ -153,6 +160,13 @@
 
       'marquee.label': 'We automate businesses in every industry',
       'marquee.items': ['Law firms', 'Therapists', 'Accountants', 'Real estate', 'Clinics', 'Dentists', 'Gyms', 'E‑commerce', 'Schools', 'Accounting firms'],
+
+      'video.eyebrow': 'See how it works',
+      'video.title': 'Velhtra, <em>in one minute.</em>',
+      'video.lead': 'What we do, how we work and the results we aim for in your business.',
+      'video.cta': 'Watch video',
+      'video.play': 'Play video',
+      'video.note': 'Video in Spanish.',
 
       'services.eyebrow': 'Services',
       'services.title': 'Everything repetitive, <em>on autopilot.</em>',

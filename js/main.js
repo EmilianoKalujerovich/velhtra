@@ -71,6 +71,22 @@
     });
   });
 
+  // Video explicativo: botón propio; al reproducir se muestran los controles nativos
+  const vid = document.getElementById('explainer');
+  const vPlay = document.getElementById('videoPlay');
+  const vFrame = document.getElementById('videoFrame');
+  if (vid && vPlay && vFrame){
+    vPlay.addEventListener('click', () => {
+      vid.controls = true;
+      vFrame.classList.add('playing');
+      vid.play().catch(() => {});
+    });
+    vid.addEventListener('play', () => { vid.controls = true; vFrame.classList.add('playing'); });
+    vid.addEventListener('ended', () => {
+      vid.controls = false; vid.currentTime = 0; vid.load(); vFrame.classList.remove('playing');
+    });
+  }
+
   // Revelado + contadores
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;

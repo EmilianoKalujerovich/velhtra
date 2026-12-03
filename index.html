@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=3">
+<link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -110,6 +110,28 @@
         <span>Abogados</span><span>Psicólogos</span><span>Contadores</span><span>Inmobiliarias</span><span>Clínicas</span>
         <span>Odontólogos</span><span>Gimnasios</span><span>E‑commerce</span><span>Escuelas</span><span>Estudios contables</span>
       </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="block video-sec" id="video">
+    <div class="wrap">
+      <span class="eyebrow rv" data-i18n="video.eyebrow">Mirá cómo funciona</span>
+      <h2 class="rv d1" data-i18n="video.title">Velhtra, <em>en un minuto.</em></h2>
+      <p class="sec-lead rv d2" data-i18n="video.lead">Qué hacemos, cómo trabajamos y qué resultados buscamos para tu negocio.</p>
+
+      <div class="video-frame rv d3" id="videoFrame">
+        <video id="explainer" preload="none" playsinline poster="assets/video/poster.jpg">
+          <source src="assets/video/velhtra-explainer-es.mp4?v=1" type="video/mp4">
+        </video>
+        <button type="button" class="video-play" id="videoPlay" data-i18n-attr="aria-label:video.play" aria-label="Reproducir video">
+          <span class="video-play-pill">
+            <span class="video-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="video-play-label"><span data-i18n="video.cta">Ver video</span> <span class="video-dur">1:11</span></span>
+          </span>
+        </button>
+      </div>
+      <p class="video-note" data-i18n="video.note"></p>
     </div>
   </section>
 
@@ -287,8 +309,8 @@
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/i18n.js?v=3"></script>
+<script src="js/i18n.js?v=4"></script>
 <script src="js/form.js?v=3"></script>
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>
