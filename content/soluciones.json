@@ -1,16 +1,15 @@
 {
   "_readme": "Fuente única de textos del catálogo de soluciones y las páginas por rubro. Después de editar, correr: python3 scripts/build_solutions.py",
-
   "ui": {
     "es": {
       "nav.solutions": "Soluciones",
       "crumb.home": "Inicio",
       "crumb.solutions": "Soluciones",
       "cat.metaTitle": "Soluciones de automatización para PyMEs — Velhtra",
-      "cat.metaDesc": "Catálogo de automatizaciones con WhatsApp e IA para PyMEs: menos turnos vacíos, cobranzas sin perseguir, consultas respondidas al instante y más. Filtrá por rubro.",
+      "cat.metaDesc": "Catálogo de automatizaciones para PyMEs: atención por WhatsApp con IA, carga de facturas, CRM y seguimiento, reportes automáticos y software a medida. Filtrá por rubro o por tipo.",
       "cat.eyebrow": "Soluciones",
       "cat.title": "Elegí el problema. <em>Nosotros lo resolvemos.</em>",
-      "cat.lead": "Soluciones listas para configurar en tu negocio y conectar con las herramientas que ya usás. Filtrá por rubro para ver las que más te sirven.",
+      "cat.lead": "Soluciones listas para configurar en tu negocio y conectar con las herramientas que ya usás. Filtrá por rubro o por tipo para ver las que más te sirven.",
       "cat.filterLabel": "Filtrar por rubro",
       "cat.all": "Todas",
       "cat.seeIndustry": "Ver la página completa para este rubro",
@@ -41,17 +40,33 @@
       "faq.tools.a": "No. Conectamos la automatización con lo que ya usás: tu WhatsApp, tu agenda, tus planillas o tu sistema de gestión.",
       "final.titleSol": "¿Cuál querés <em>poner en marcha primero?</em>",
       "final.leadSol": "Agendá una charla de 15 minutos. Te ayudamos a elegir por dónde empezar, sin compromiso.",
-      "form.interest": "Me interesa la solución «{x}». "
+      "form.interest": "Me interesa la solución «{x}». ",
+      "cat.rubroLabel": "Rubro",
+      "cat.tipoLabel": "Tipo",
+      "type.atencion": "Atención por WhatsApp",
+      "type.crm": "CRM y seguimiento",
+      "type.documentos": "Facturas y documentos",
+      "type.reportes": "Reportes",
+      "type.medida": "Software a medida",
+      "type.atencion.lead": "Tus clientes atendidos al instante, en su WhatsApp.",
+      "type.crm.lead": "Que ningún contacto se enfríe y cada cliente vuelva.",
+      "type.documentos.lead": "Lo administrativo, sin tipear ni perseguir a nadie.",
+      "type.reportes.lead": "Los números de tu negocio, al día y sin planillas.",
+      "type.medida.lead": "Cuando la herramienta que necesitás no existe, la construimos.",
+      "ind.moreEyebrow": "Y además",
+      "ind.moreTitle": "Más soluciones <em>para tu rubro.</em>",
+      "home.sol.alsoLabel": "Y también:",
+      "cat.allTypes": "Todos"
     },
     "en": {
       "nav.solutions": "Solutions",
       "crumb.home": "Home",
       "crumb.solutions": "Solutions",
       "cat.metaTitle": "Automation solutions for small businesses — Velhtra",
-      "cat.metaDesc": "A catalog of WhatsApp and AI automations for small businesses: fewer empty appointments, payments collected without chasing, inquiries answered instantly and more. Filter by industry.",
+      "cat.metaDesc": "A catalog of automations for small businesses: AI WhatsApp service, invoice processing, CRM and follow-up, automated reports and custom software. Filter by industry or type.",
       "cat.eyebrow": "Solutions",
       "cat.title": "Pick the problem. <em>We’ll solve it.</em>",
-      "cat.lead": "Ready-made solutions we configure for your business and connect to the tools you already use. Filter by industry to see the ones that fit you best.",
+      "cat.lead": "Ready-made solutions we configure for your business and connect to the tools you already use. Filter by industry or type to see the ones that fit you best.",
       "cat.filterLabel": "Filter by industry",
       "cat.all": "All",
       "cat.seeIndustry": "See the full page for this industry",
@@ -82,13 +97,30 @@
       "faq.tools.a": "No. We connect the automation to what you already use: your WhatsApp, calendar, spreadsheets or management system.",
       "final.titleSol": "Which one do you want <em>to launch first?</em>",
       "final.leadSol": "Book a 15-minute call. We’ll help you choose where to start, no strings attached.",
-      "form.interest": "I’m interested in the “{x}” solution. "
+      "form.interest": "I’m interested in the “{x}” solution. ",
+      "cat.rubroLabel": "Industry",
+      "cat.tipoLabel": "Type",
+      "type.atencion": "WhatsApp service",
+      "type.crm": "CRM & follow-up",
+      "type.documentos": "Invoices & documents",
+      "type.reportes": "Reports",
+      "type.medida": "Custom software",
+      "type.atencion.lead": "Your clients served instantly, on their WhatsApp.",
+      "type.crm.lead": "No lead goes cold and every client comes back.",
+      "type.documentos.lead": "Paperwork without typing or chasing anyone.",
+      "type.reportes.lead": "Your business numbers, up to date and without spreadsheets.",
+      "type.medida.lead": "When the tool you need doesn’t exist, we build it.",
+      "ind.moreEyebrow": "And also",
+      "ind.moreTitle": "More solutions <em>for your industry.</em>",
+      "home.sol.alsoLabel": "And also:",
+      "cat.allTypes": "All"
     }
   },
-
   "solutions": [
     {
-      "id": "consultas", "icon": "chat", "all": true,
+      "id": "consultas",
+      "icon": "chat",
+      "all": true,
       "es": {
         "title": "Ninguna consulta sin respuesta",
         "problem": "“Nos escriben a la noche o el fin de semana y, cuando respondemos, ya eligieron a otro.”",
@@ -110,10 +142,12 @@
         "s3": "Books, takes the order or hands you the conversation with the full context.",
         "measure": "Time to first reply and inquiries handled after hours.",
         "tag": "Every industry"
-      }
+      },
+      "cat": "atencion"
     },
     {
-      "id": "turnos", "icon": "calendar",
+      "id": "turnos",
+      "icon": "calendar",
       "es": {
         "title": "Menos turnos vacíos",
         "problem": "“Los pacientes se olvidan, avisan tarde o directamente no vienen.”",
@@ -135,10 +169,12 @@
         "s3": "Freed slots are offered to the waiting list automatically.",
         "measure": "No-show rate before and after, and appointments recovered per month.",
         "tag": "Practices · Clinics · Gyms"
-      }
+      },
+      "cat": "atencion"
     },
     {
-      "id": "cobranzas", "icon": "card",
+      "id": "cobranzas",
+      "icon": "card",
       "es": {
         "title": "Cobrá sin perseguir a nadie",
         "problem": "“Me incomoda reclamar pagos y se me pasan los vencimientos.”",
@@ -160,35 +196,12 @@
         "s3": "Automatic confirmation and receipt. Tricky cases go to a person.",
         "measure": "Average days to collect and overdue payments recovered.",
         "tag": "Firms · Real estate · Gyms"
-      }
-    },
-    {
-      "id": "documentos", "icon": "doc",
-      "es": {
-        "title": "Documentación completa, sin perseguir",
-        "problem": "“Todos los meses persigo a cada cliente para que me mande sus comprobantes.”",
-        "short": "Pedimos cada documento por WhatsApp, revisamos que esté completo y legible, y recordamos lo que falta.",
-        "text": "Pedimos cada documento por WhatsApp, revisamos que llegue completo y legible, lo archivamos donde corresponde y recordamos lo que falta.",
-        "s1": "Pedido automático de lo que corresponde a cada cliente y período.",
-        "s2": "La IA revisa que el archivo sea el correcto y se lea bien. En las facturas, extrae los datos.",
-        "s3": "Todo queda ordenado por cliente, y lo que falta se reclama solo.",
-        "measure": "Legajos completos y días hasta tener toda la documentación.",
-        "tag": "Estudios contables · Abogados · Inmobiliarias"
       },
-      "en": {
-        "title": "Complete paperwork, no chasing",
-        "problem": "“Every month I chase each client to send me their receipts.”",
-        "short": "We request each document on WhatsApp, check it’s complete and readable, and follow up on what’s missing.",
-        "text": "We request each document on WhatsApp, check it arrives complete and readable, file it where it belongs and follow up on what’s missing.",
-        "s1": "Automatic requests for what each client owes for each period.",
-        "s2": "AI checks it’s the right file and readable. For invoices, it extracts the data.",
-        "s3": "Everything is organized by client, and missing items are requested automatically.",
-        "measure": "Complete files and days until all paperwork is in.",
-        "tag": "Accounting firms · Law firms · Real estate"
-      }
+      "cat": "atencion"
     },
     {
-      "id": "estado", "icon": "clock",
+      "id": "estado",
+      "icon": "clock",
       "es": {
         "title": "“¿Cómo va lo mío?”, respondido solo",
         "problem": "“Pierdo horas por día contestando en qué estado está cada trámite.”",
@@ -210,10 +223,12 @@
         "s3": "If there’s news or something sensitive, it hands you the conversation.",
         "measure": "Hours per week saved on repeat questions.",
         "tag": "Accounting firms · Law firms · Agencies"
-      }
+      },
+      "cat": "atencion"
     },
     {
-      "id": "calificacion", "icon": "funnel",
+      "id": "calificacion",
+      "icon": "funnel",
       "es": {
         "title": "Solo clientes listos para avanzar",
         "problem": "“Pasamos el día respondiendo a gente que solo está mirando.”",
@@ -235,10 +250,12 @@
         "s3": "Books the visit or meeting and sends you a summary of the client.",
         "measure": "Visits booked and team hours per deal.",
         "tag": "Real estate · Car dealers · Services"
-      }
+      },
+      "cat": "crm"
     },
     {
-      "id": "reactivacion", "icon": "refresh",
+      "id": "reactivacion",
+      "icon": "refresh",
       "es": {
         "title": "Clientes que vuelven",
         "problem": "“Tenemos cientos de clientes que vinieron una vez y nunca más supimos de ellos.”",
@@ -260,10 +277,12 @@
         "s3": "Anyone who replies can book or buy in the same chat.",
         "measure": "Clients who came back and the revenue they brought.",
         "tag": "Dentists · Beauty · Gyms"
-      }
+      },
+      "cat": "crm"
     },
     {
-      "id": "resenas", "icon": "star",
+      "id": "resenas",
+      "icon": "star",
       "es": {
         "title": "Más reseñas en Google",
         "problem": "“Los clientes contentos no dejan reseñas. Los que tuvieron un problema, sí.”",
@@ -285,10 +304,226 @@
         "s3": "If someone mentions a problem, you get an alert to fix it in time.",
         "measure": "Number of reviews and average rating, month by month.",
         "tag": "Any customer-facing business"
+      },
+      "cat": "crm"
+    },
+    {
+      "id": "leads",
+      "icon": "inbox",
+      "cat": "crm",
+      "industries": [
+        "inmobiliarias",
+        "gimnasios",
+        "clinicas"
+      ],
+      "es": {
+        "title": "Todos tus contactos, en un solo lugar",
+        "problem": "“Las consultas llegan por la web, Instagram, WhatsApp y mail, y algunas se pierden en el camino.”",
+        "short": "Juntamos los contactos de todos tus canales en un solo lugar, los asignamos y avisamos a la persona indicada en el momento.",
+        "text": "Juntamos los contactos que llegan por tu web, redes, WhatsApp, mail y portales en un solo CRM o planilla, sin duplicados. Cada uno se asigna a una persona, que recibe el aviso en el momento.",
+        "s1": "Captura cada contacto nuevo, venga del canal que venga.",
+        "s2": "Evita duplicados y completa los datos que faltan.",
+        "s3": "Lo asigna a quien corresponde y le avisa por WhatsApp o mail al instante.",
+        "measure": "Tiempo hasta el primer contacto y consultas que se perdían.",
+        "tag": "Ventas · Inmobiliarias · Servicios"
+      },
+      "en": {
+        "title": "All your leads in one place",
+        "problem": "“Inquiries come in through the website, Instagram, WhatsApp and email, and some get lost along the way.”",
+        "short": "We bring leads from every channel into one place, assign them and alert the right person instantly.",
+        "text": "We bring leads from your website, social media, WhatsApp, email and listing sites into a single CRM or spreadsheet, with no duplicates. Each one is assigned to a person, who gets alerted instantly.",
+        "s1": "Captures every new lead, whatever channel it comes from.",
+        "s2": "Avoids duplicates and fills in missing details.",
+        "s3": "Assigns it to the right person and alerts them on WhatsApp or email instantly.",
+        "measure": "Time to first contact and leads that used to slip away.",
+        "tag": "Sales · Real estate · Services"
       }
     },
     {
-      "id": "negocio", "icon": "chart", "all": true,
+      "id": "seguimiento",
+      "icon": "send",
+      "cat": "crm",
+      "industries": [
+        "clinicas",
+        "contables"
+      ],
+      "es": {
+        "title": "Ningún presupuesto sin seguimiento",
+        "problem": "“Mandamos presupuestos y, si el cliente no responde, nadie vuelve a escribirle.”",
+        "short": "Después de cada presupuesto hacemos el seguimiento en el momento justo, y te avisamos cuando el cliente responde.",
+        "text": "Después de enviar un presupuesto, el seguimiento sale solo: un mensaje a los pocos días, otro más adelante, y un aviso a tu equipo cuando el cliente responde.",
+        "s1": "Registra cada presupuesto enviado y su fecha.",
+        "s2": "Envía mensajes de seguimiento amables en los días que definas.",
+        "s3": "Cuando el cliente responde, le avisa al vendedor. Si no avanza, queda marcado como perdido, con el motivo.",
+        "measure": "Porcentaje de presupuestos que se cierran.",
+        "tag": "Servicios · Odontólogos · Estudios"
+      },
+      "en": {
+        "title": "No quote without follow-up",
+        "problem": "“We send quotes and, if the client doesn’t reply, nobody writes back.”",
+        "short": "After every quote we follow up at the right time and let you know when the client replies.",
+        "text": "After a quote goes out, follow-up happens on its own: a message a few days later, another further on, and an alert to your team when the client replies.",
+        "s1": "Logs every quote sent and its date.",
+        "s2": "Sends friendly follow-up messages on the days you choose.",
+        "s3": "When the client replies, it alerts the salesperson. If it stalls, it’s marked as lost, with the reason.",
+        "measure": "Share of quotes that close.",
+        "tag": "Services · Dentists · Firms"
+      }
+    },
+    {
+      "id": "prioridades",
+      "icon": "target",
+      "cat": "crm",
+      "industries": [
+        "inmobiliarias"
+      ],
+      "es": {
+        "title": "Tu equipo sabe a quién llamar hoy",
+        "problem": "“Cada vendedor arranca el día sin saber qué cliente atender primero.”",
+        "short": "Cada mañana, cada persona recibe la lista de clientes a contactar y por qué, ordenada por lo que más impacta.",
+        "text": "Cada mañana, cada persona del equipo recibe su lista de clientes a contactar, con el motivo y la próxima acción: presupuestos por vencer, clientes que dejaron de comprar, cobros pendientes.",
+        "s1": "Analiza tu CRM, tus ventas y tus cobros todas las noches.",
+        "s2": "Ordena los clientes por urgencia e ingreso en juego.",
+        "s3": "Envía a cada persona su lista del día, con el motivo y la acción sugerida.",
+        "measure": "Acciones comerciales completadas y ventas recuperadas.",
+        "tag": "Equipos de ventas · Distribuidoras · Servicios"
+      },
+      "en": {
+        "title": "Your team knows who to call today",
+        "problem": "“Every salesperson starts the day not knowing which client to handle first.”",
+        "short": "Every morning each person gets the list of clients to contact and why, ranked by impact.",
+        "text": "Every morning each team member gets their list of clients to contact, with the reason and next step: quotes about to expire, clients who stopped buying, pending payments.",
+        "s1": "Analyzes your CRM, sales and payments every night.",
+        "s2": "Ranks clients by urgency and revenue at stake.",
+        "s3": "Sends each person their list for the day, with the reason and suggested action.",
+        "measure": "Sales actions completed and revenue recovered.",
+        "tag": "Sales teams · Distributors · Services"
+      }
+    },
+    {
+      "id": "documentos",
+      "icon": "doc",
+      "es": {
+        "title": "Documentación completa, sin perseguir",
+        "problem": "“Todos los meses persigo a cada cliente para que me mande sus comprobantes.”",
+        "short": "Pedimos cada documento por WhatsApp, revisamos que esté completo y legible, y recordamos lo que falta.",
+        "text": "Pedimos cada documento por WhatsApp, revisamos que llegue completo y legible, lo archivamos donde corresponde y recordamos lo que falta.",
+        "s1": "Pedido automático de lo que corresponde a cada cliente y período.",
+        "s2": "La IA revisa que el archivo sea el correcto y se lea bien. En las facturas, extrae los datos.",
+        "s3": "Todo queda ordenado por cliente, y lo que falta se reclama solo.",
+        "measure": "Legajos completos y días hasta tener toda la documentación.",
+        "tag": "Estudios contables · Abogados · Inmobiliarias"
+      },
+      "en": {
+        "title": "Complete paperwork, no chasing",
+        "problem": "“Every month I chase each client to send me their receipts.”",
+        "short": "We request each document on WhatsApp, check it’s complete and readable, and follow up on what’s missing.",
+        "text": "We request each document on WhatsApp, check it arrives complete and readable, file it where it belongs and follow up on what’s missing.",
+        "s1": "Automatic requests for what each client owes for each period.",
+        "s2": "AI checks it’s the right file and readable. For invoices, it extracts the data.",
+        "s3": "Everything is organized by client, and missing items are requested automatically.",
+        "measure": "Complete files and days until all paperwork is in.",
+        "tag": "Accounting firms · Law firms · Real estate"
+      },
+      "cat": "documentos"
+    },
+    {
+      "id": "facturas",
+      "icon": "receipt",
+      "cat": "documentos",
+      "industries": [
+        "contables",
+        "clinicas",
+        "gimnasios"
+      ],
+      "es": {
+        "title": "Facturas cargadas sin tipear",
+        "problem": "“Pasamos horas copiando facturas de proveedores al sistema, y siempre se escapa algún error.”",
+        "short": "Las facturas llegan por mail o WhatsApp, la IA las lee, las valida y las carga en tu sistema o planilla.",
+        "text": "Las facturas de proveedores llegan por mail o WhatsApp y la IA las lee: proveedor, CUIT, importes, impuestos y vencimiento. Valida los datos, detecta duplicados y las carga donde corresponde.",
+        "s1": "Recibe facturas en PDF o foto, desde un mail o un WhatsApp dedicado.",
+        "s2": "Extrae los datos, controla el CUIT y el CAE, y detecta facturas repetidas.",
+        "s3": "Las carga en tu sistema o planilla y te muestra solo las que necesitan revisión.",
+        "measure": "Horas de carga manual y errores evitados por mes.",
+        "tag": "Administración · Estudios contables · Comercios"
+      },
+      "en": {
+        "title": "Invoices entered without typing",
+        "problem": "“We spend hours copying supplier invoices into the system, and some error always slips through.”",
+        "short": "Invoices arrive by email or WhatsApp; AI reads them, checks them and loads them into your system or spreadsheet.",
+        "text": "Supplier invoices arrive by email or WhatsApp and AI reads them: supplier, tax ID, amounts, taxes and due date. It checks the data, catches duplicates and loads them where they belong.",
+        "s1": "Receives invoices as PDF or photo, from a dedicated email or WhatsApp.",
+        "s2": "Extracts the data, checks the tax ID and the ARCA authorization code (CAE), and flags duplicate invoices.",
+        "s3": "Loads them into your system or spreadsheet and shows you only the ones that need review.",
+        "measure": "Hours of manual entry and errors avoided per month.",
+        "tag": "Back office · Accounting firms · Retail"
+      }
+    },
+    {
+      "id": "conciliacion",
+      "icon": "swap",
+      "cat": "documentos",
+      "industries": [
+        "contables",
+        "gimnasios"
+      ],
+      "es": {
+        "title": "Pagos conciliados solos",
+        "problem": "“A fin de mes cruzamos a mano el banco con las facturas para saber quién pagó.”",
+        "short": "Cruzamos los movimientos del banco y de Mercado Pago con tus facturas, y te mostramos solo lo que no cierra.",
+        "text": "Cruzamos automáticamente los movimientos del banco y de Mercado Pago con tus facturas y cobros. Lo que coincide queda conciliado; lo que no, te lo marcamos para revisar.",
+        "s1": "Toma los movimientos del banco y de Mercado Pago todos los días.",
+        "s2": "Los empareja con facturas y cobros por importe, fecha y referencia.",
+        "s3": "Te avisa solo de lo que no cierra: pagos sin factura o facturas impagas.",
+        "measure": "Días para cerrar el mes y diferencias sin identificar.",
+        "tag": "Administración · Estudios contables · Gimnasios"
+      },
+      "en": {
+        "title": "Payments reconciled automatically",
+        "problem": "“At month-end we manually match the bank against invoices to see who paid.”",
+        "short": "We match bank and Mercado Pago transactions against your invoices and show you only what doesn’t add up.",
+        "text": "We automatically match bank and Mercado Pago transactions against your invoices and payments. Whatever matches is reconciled; whatever doesn’t is flagged for review.",
+        "s1": "Pulls bank and Mercado Pago transactions every day.",
+        "s2": "Matches them to invoices and payments by amount, date and reference.",
+        "s3": "Alerts you only to what doesn’t add up: payments without an invoice or unpaid invoices.",
+        "measure": "Days to close the month and unidentified differences.",
+        "tag": "Back office · Accounting firms · Gyms"
+      }
+    },
+    {
+      "id": "contratos",
+      "icon": "docclock",
+      "cat": "documentos",
+      "industries": [
+        "inmobiliarias"
+      ],
+      "es": {
+        "title": "Contratos y vencimientos bajo control",
+        "problem": "“Nos enteramos de que un contrato venció o había que actualizarlo cuando ya era tarde.”",
+        "short": "La IA lee tus contratos, extrae fechas clave y actualizaciones, y te avisa con tiempo.",
+        "text": "La IA lee tus contratos y extrae lo importante: partes, vencimientos, renovaciones y actualizaciones de precio. Te avisa con tiempo y prepara el aviso para la otra parte.",
+        "s1": "Subís los contratos, o los toma de tu carpeta, y la IA extrae fechas y condiciones.",
+        "s2": "Arma un calendario con vencimientos, renovaciones y actualizaciones por índice.",
+        "s3": "Te avisa antes de cada fecha y deja listo el mensaje para enviar.",
+        "measure": "Vencimientos y actualizaciones que se gestionan a tiempo.",
+        "tag": "Inmobiliarias · Estudios · PyMEs"
+      },
+      "en": {
+        "title": "Contracts and deadlines under control",
+        "problem": "“We find out a contract expired or needed a price update when it’s already too late.”",
+        "short": "AI reads your contracts, pulls out key dates and price updates, and alerts you ahead of time.",
+        "text": "AI reads your contracts and pulls out what matters: parties, expiry dates, renewals and price adjustments. It alerts you in time and drafts the notice for the other party.",
+        "s1": "You upload the contracts, or it picks them up from your folder, and AI extracts dates and terms.",
+        "s2": "Builds a calendar with expiries, renewals and index-based price adjustments.",
+        "s3": "Alerts you before each date and has the message ready to send.",
+        "measure": "Expiries and adjustments handled on time.",
+        "tag": "Real estate · Firms · Small businesses"
+      }
+    },
+    {
+      "id": "negocio",
+      "icon": "chart",
+      "all": true,
       "es": {
         "title": "Tu negocio, en un mensaje",
         "problem": "“Para saber cómo venimos tengo que abrir tres sistemas y una planilla.”",
@@ -310,10 +545,196 @@
         "s3": "And whenever you want, you ask and it answers on the spot.",
         "measure": "Hours you stop spending on building reports.",
         "tag": "Owners and managers"
+      },
+      "cat": "reportes"
+    },
+    {
+      "id": "tablero",
+      "icon": "grid",
+      "cat": "reportes",
+      "industries": [
+        "clinicas",
+        "gimnasios",
+        "inmobiliarias"
+      ],
+      "es": {
+        "title": "Tus números, en un tablero en vivo",
+        "problem": "“Para ver cómo va el mes, alguien tiene que pasar dos días armando una planilla.”",
+        "short": "Un tablero que se actualiza solo con ventas, cobros, turnos o stock. Sin armar planillas.",
+        "text": "Conectamos tus sistemas y planillas en un tablero que se actualiza solo: ventas, cobros, turnos, stock y lo que necesites ver. Desde la compu o el celular.",
+        "s1": "Conectamos tus fuentes: facturación, agenda, banco, planillas o tienda online.",
+        "s2": "Definimos con vos los indicadores que importan para tu negocio.",
+        "s3": "El tablero se actualiza solo y lo ves cuando quieras, también desde el celular.",
+        "measure": "Horas de armado de reportes y decisiones tomadas con datos al día.",
+        "tag": "Dueños y gerentes"
+      },
+      "en": {
+        "title": "Your numbers on a live dashboard",
+        "problem": "“To see how the month is going, someone has to spend two days building a spreadsheet.”",
+        "short": "A dashboard that updates itself with sales, payments, appointments or stock. No spreadsheets.",
+        "text": "We connect your systems and spreadsheets into a dashboard that updates itself: sales, payments, appointments, stock and whatever you need to see. On your computer or phone.",
+        "s1": "We connect your sources: invoicing, calendar, bank, spreadsheets or online store.",
+        "s2": "We define with you the metrics that matter for your business.",
+        "s3": "The dashboard updates itself and you check it whenever you want, from your phone too.",
+        "measure": "Hours spent building reports and decisions made with up-to-date data.",
+        "tag": "Owners and managers"
+      }
+    },
+    {
+      "id": "alertas",
+      "icon": "bell",
+      "cat": "reportes",
+      "industries": [
+        "gimnasios",
+        "clinicas"
+      ],
+      "es": {
+        "title": "Enterate antes de que sea un problema",
+        "problem": "“Nos dimos cuenta de que las ventas venían cayendo cuando ya había pasado un mes.”",
+        "short": "Te avisamos por WhatsApp cuando algo se sale de lo normal: ventas que caen, stock bajo o un cliente importante que dejó de comprar.",
+        "text": "Definimos con vos qué es normal en tu negocio y te avisamos por WhatsApp apenas algo se sale de eso: ventas que caen, stock bajo, un cliente grande que dejó de comprar o una caja que no alcanza.",
+        "s1": "Revisa tus datos todos los días, sin que nadie tenga que mirar.",
+        "s2": "Detecta lo que se sale de lo normal, según las reglas que definimos con vos.",
+        "s3": "Te avisa al instante, con el dato y el contexto para decidir.",
+        "measure": "Problemas detectados a tiempo.",
+        "tag": "Dueños y gerentes · Comercios"
+      },
+      "en": {
+        "title": "Know before it becomes a problem",
+        "problem": "“We noticed sales were dropping a month after it started.”",
+        "short": "We alert you on WhatsApp when something is off: falling sales, low stock or a key client who stopped buying.",
+        "text": "We define with you what normal looks like for your business and alert you on WhatsApp as soon as something is off: falling sales, low stock, a big client who stopped buying or cash running short.",
+        "s1": "Checks your data every day, without anyone having to look.",
+        "s2": "Spots what’s out of the ordinary, based on rules we set with you.",
+        "s3": "Alerts you instantly, with the figure and the context to decide.",
+        "measure": "Problems caught in time.",
+        "tag": "Owners and managers · Retail"
+      }
+    },
+    {
+      "id": "informes",
+      "icon": "docchart",
+      "cat": "reportes",
+      "industries": [
+        "inmobiliarias",
+        "contables"
+      ],
+      "es": {
+        "title": "Informes a tus clientes, sin armarlos",
+        "problem": "“Todos los meses armamos a mano el informe de cada cliente, y nos lleva días.”",
+        "short": "El informe mensual de cada cliente se arma solo con tus datos, con tu marca, y se envía en fecha.",
+        "text": "El informe periódico de cada cliente se arma solo con tus datos: números, avances y novedades, con tu marca. Lo revisás en minutos y se envía en fecha.",
+        "s1": "Toma los datos de cada cliente de tus sistemas y planillas.",
+        "s2": "Arma el informe con tu diseño y un resumen redactado con IA.",
+        "s3": "Te lo deja para revisar y lo envía por mail o WhatsApp en la fecha acordada.",
+        "measure": "Horas por informe y entregas en fecha.",
+        "tag": "Agencias · Estudios · Inmobiliarias"
+      },
+      "en": {
+        "title": "Client reports, without building them",
+        "problem": "“Every month we build each client’s report by hand, and it takes days.”",
+        "short": "Each client’s monthly report builds itself from your data, with your branding, and goes out on time.",
+        "text": "Each client’s periodic report builds itself from your data: numbers, progress and updates, with your branding. You review it in minutes and it goes out on time.",
+        "s1": "Pulls each client’s data from your systems and spreadsheets.",
+        "s2": "Builds the report with your design and an AI-written summary.",
+        "s3": "Leaves it for you to review and sends it by email or WhatsApp on the agreed date.",
+        "measure": "Hours per report and on-time deliveries.",
+        "tag": "Agencies · Firms · Real estate"
+      }
+    },
+    {
+      "id": "portal",
+      "icon": "browser",
+      "cat": "medida",
+      "industries": [
+        "contables",
+        "inmobiliarias"
+      ],
+      "es": {
+        "title": "Tu propio portal de clientes",
+        "problem": "“Los clientes nos piden por mail documentos que ya les mandamos tres veces.”",
+        "short": "Un portal con tu marca donde cada cliente ve su estado, descarga sus documentos y sube lo que falta.",
+        "text": "Un portal con tu marca donde cada cliente entra con su usuario, ve en qué está lo suyo, descarga documentos y facturas, y sube lo que te falta.",
+        "s1": "Cada cliente entra con su usuario, desde la compu o el celular.",
+        "s2": "Ve su estado, sus documentos, facturas y novedades, siempre actualizados.",
+        "s3": "Sube archivos y hace pedidos, que te llegan ordenados.",
+        "measure": "Consultas y pedidos de documentos que dejan de llegarte.",
+        "tag": "Estudios · Inmobiliarias · Servicios"
+      },
+      "en": {
+        "title": "Your own client portal",
+        "problem": "“Clients email us for documents we’ve already sent them three times.”",
+        "short": "A branded portal where each client sees their status, downloads their documents and uploads what’s missing.",
+        "text": "A portal with your branding where each client logs in, sees where things stand, downloads documents and invoices, and uploads what you need.",
+        "s1": "Each client logs in with their own account, on computer or phone.",
+        "s2": "They see their status, documents, invoices and updates, always current.",
+        "s3": "They upload files and make requests, which reach you organized.",
+        "measure": "Questions and document requests you stop receiving.",
+        "tag": "Firms · Real estate · Services"
+      }
+    },
+    {
+      "id": "integraciones",
+      "icon": "plug",
+      "cat": "medida",
+      "industries": [
+        "gimnasios"
+      ],
+      "es": {
+        "title": "Tus sistemas, hablando entre sí",
+        "problem": "“Cargamos los mismos datos en tres sistemas distintos, y nunca coinciden.”",
+        "short": "Conectamos tus herramientas para que los datos se carguen una sola vez: tienda, facturación, stock y planillas.",
+        "text": "Conectamos las herramientas que ya usás para que los datos pasen solos de una a otra: tienda online, facturación, stock, CRM y planillas. Se cargan una vez y quedan iguales en todos lados.",
+        "s1": "Relevamos qué sistemas usás y por dónde pasan los datos hoy.",
+        "s2": "Los conectamos con integraciones a medida, sin cambiar tus herramientas.",
+        "s3": "Monitoreamos que todo siga sincronizado y te avisamos si algo falla.",
+        "measure": "Datos que dejan de cargarse dos veces y errores evitados.",
+        "tag": "Comercios · E‑commerce · PyMEs"
+      },
+      "en": {
+        "title": "Your systems, talking to each other",
+        "problem": "“We enter the same data in three different systems, and they never match.”",
+        "short": "We connect your tools so data is entered once: store, invoicing, stock and spreadsheets.",
+        "text": "We connect the tools you already use so data flows between them on its own: online store, invoicing, stock, CRM and spreadsheets. Entered once, identical everywhere.",
+        "s1": "We map which systems you use and how data moves today.",
+        "s2": "We connect them with custom integrations, without changing your tools.",
+        "s3": "We monitor that everything stays in sync and alert you if something fails.",
+        "measure": "Data no longer entered twice and errors avoided.",
+        "tag": "Retail · E‑commerce · Small businesses"
+      }
+    },
+    {
+      "id": "planilla",
+      "icon": "table",
+      "cat": "medida",
+      "industries": [
+        "clinicas",
+        "contables"
+      ],
+      "es": {
+        "title": "Adiós a la planilla gigante",
+        "problem": "“Todo el negocio depende de una planilla que tocan cinco personas y nadie se anima a cambiar.”",
+        "short": "Convertimos la planilla crítica de tu negocio en una aplicación simple, con permisos, historial y formularios.",
+        "text": "Convertimos esa planilla de la que depende todo en una aplicación simple: cada persona ve y carga solo lo suyo, con formularios, permisos e historial de cambios.",
+        "s1": "Entendemos cómo usa tu equipo la planilla hoy y qué problemas trae.",
+        "s2": "Diseñamos una aplicación a medida, simple de usar, que respeta tu forma de trabajar.",
+        "s3": "Migramos tus datos y la dejamos funcionando, con soporte.",
+        "measure": "Errores de carga, tiempo por tarea y dependencia de una sola persona.",
+        "tag": "Todo negocio que vive en Excel"
+      },
+      "en": {
+        "title": "Goodbye to the giant spreadsheet",
+        "problem": "“The whole business depends on a spreadsheet five people edit and nobody dares to change.”",
+        "short": "We turn your business’s critical spreadsheet into a simple app, with permissions, history and forms.",
+        "text": "We turn the spreadsheet everything depends on into a simple app: each person sees and enters only what’s theirs, with forms, permissions and a change history.",
+        "s1": "We understand how your team uses the spreadsheet today and the problems it causes.",
+        "s2": "We design a custom app that’s easy to use and fits the way you work.",
+        "s3": "We migrate your data and leave it running, with support.",
+        "measure": "Data-entry errors, time per task and dependence on one person.",
+        "tag": "Any business that runs on Excel"
       }
     }
   ],
-
   "custom": {
     "es": {
       "title": "¿No encontrás lo que necesitás?",
@@ -326,11 +747,16 @@
       "cta": "Tell us your case"
     }
   },
-
   "industries": [
     {
-      "id": "clinicas", "slug": "clinicas",
-      "solutions": ["turnos", "consultas", "reactivacion", "resenas"],
+      "id": "clinicas",
+      "slug": "clinicas",
+      "solutions": [
+        "turnos",
+        "consultas",
+        "reactivacion",
+        "resenas"
+      ],
       "es": {
         "name": "Clínicas y consultorios",
         "metaTitle": "Automatización con WhatsApp para clínicas y consultorios — Velhtra",
@@ -344,11 +770,26 @@
         "p3t": "Pacientes que no vuelven al control",
         "p3": "Nadie tiene tiempo de recordarles, y se pierden.",
         "chat": [
-          ["in", "Hola Laura. Te recordamos tu turno con la Dra. Pérez mañana a las 16:00. ¿Lo confirmás?"],
-          ["out", "No voy a poder, ¿hay otro día?"],
-          ["in", "Claro. Tengo jueves 10:30 o viernes 18:00. ¿Cuál te queda mejor?"],
-          ["out", "Viernes 18"],
-          ["in", "Listo ✅ Tu turno quedó para el viernes a las 18:00. Te avisamos el día anterior."]
+          [
+            "in",
+            "Hola Laura. Te recordamos tu turno con la Dra. Pérez mañana a las 16:00. ¿Lo confirmás?"
+          ],
+          [
+            "out",
+            "No voy a poder, ¿hay otro día?"
+          ],
+          [
+            "in",
+            "Claro. Tengo jueves 10:30 o viernes 18:00. ¿Cuál te queda mejor?"
+          ],
+          [
+            "out",
+            "Viernes 18"
+          ],
+          [
+            "in",
+            "Listo ✅ Tu turno quedó para el viernes a las 18:00. Te avisamos el día anterior."
+          ]
         ],
         "faqQ": "¿Funciona con mi agenda o sistema de turnos actual?",
         "faqA": "En la mayoría de los casos, sí: trabajamos con Google Calendar, planillas y sistemas que permiten integración. En el diagnóstico revisamos el tuyo."
@@ -366,19 +807,40 @@
         "p3t": "Patients who don’t come back for check-ups",
         "p3": "Nobody has time to remind them, so they drift away.",
         "chat": [
-          ["in", "Hi Laura. Just a reminder of your appointment with Dr. Pérez tomorrow at 4:00 pm. Can you confirm?"],
-          ["out", "I can’t make it, is there another day?"],
-          ["in", "Sure. I have Thursday 10:30 am or Friday 6:00 pm. Which works best?"],
-          ["out", "Friday 6"],
-          ["in", "Done ✅ Your appointment is now Friday at 6:00 pm. We’ll remind you the day before."]
+          [
+            "in",
+            "Hi Laura. Just a reminder of your appointment with Dr. Pérez tomorrow at 4:00 pm. Can you confirm?"
+          ],
+          [
+            "out",
+            "I can’t make it, is there another day?"
+          ],
+          [
+            "in",
+            "Sure. I have Thursday 10:30 am or Friday 6:00 pm. Which works best?"
+          ],
+          [
+            "out",
+            "Friday 6"
+          ],
+          [
+            "in",
+            "Done ✅ Your appointment is now Friday at 6:00 pm. We’ll remind you the day before."
+          ]
         ],
         "faqQ": "Does it work with my current calendar or booking system?",
         "faqA": "In most cases, yes: we work with Google Calendar, spreadsheets and systems that allow integrations. We review yours during discovery."
       }
     },
     {
-      "id": "contables", "slug": "estudios-contables",
-      "solutions": ["documentos", "estado", "cobranzas", "consultas"],
+      "id": "contables",
+      "slug": "estudios-contables",
+      "solutions": [
+        "documentos",
+        "estado",
+        "cobranzas",
+        "consultas"
+      ],
       "es": {
         "name": "Estudios contables",
         "metaTitle": "Automatización con WhatsApp para estudios contables — Velhtra",
@@ -392,11 +854,26 @@
         "p3t": "Honorarios que se cobran tarde",
         "p3": "Reclamar a un cliente siempre incomoda, y se posterga.",
         "chat": [
-          ["in", "Hola Martín. Para cerrar noviembre nos faltan tus facturas de compra. Podés mandarlas por acá, en foto o PDF."],
-          ["out", "Ahí te mando 3 📎"],
-          ["in", "Recibidas ✅ Las 3 facturas se leyeron bien y ya están cargadas."],
-          ["in", "Solo falta la factura del alquiler. ¿Me la mandás cuando la tengas?"],
-          ["out", "Dale, mañana te la paso"]
+          [
+            "in",
+            "Hola Martín. Para cerrar noviembre nos faltan tus facturas de compra. Podés mandarlas por acá, en foto o PDF."
+          ],
+          [
+            "out",
+            "Ahí te mando 3 📎"
+          ],
+          [
+            "in",
+            "Recibidas ✅ Las 3 facturas se leyeron bien y ya están cargadas."
+          ],
+          [
+            "in",
+            "Solo falta la factura del alquiler. ¿Me la mandás cuando la tengas?"
+          ],
+          [
+            "out",
+            "Dale, mañana te la paso"
+          ]
         ],
         "faqQ": "¿Mis clientes tienen que instalar algo?",
         "faqA": "No. Mandan sus comprobantes por WhatsApp, como ya lo hacen, en foto o PDF. Del resto nos ocupamos nosotros."
@@ -414,19 +891,40 @@
         "p3t": "Fees collected late",
         "p3": "Asking a client for payment is always awkward, so it gets put off.",
         "chat": [
-          ["in", "Hi Martín. To close November we still need your purchase invoices. You can send them here, as a photo or PDF."],
-          ["out", "Sending 3 📎"],
-          ["in", "Got them ✅ All 3 invoices were read correctly and are already loaded."],
-          ["in", "We’re only missing your rent invoice. Can you send it when you have it?"],
-          ["out", "Sure, I’ll send it tomorrow"]
+          [
+            "in",
+            "Hi Martín. To close November we still need your purchase invoices. You can send them here, as a photo or PDF."
+          ],
+          [
+            "out",
+            "Sending 3 📎"
+          ],
+          [
+            "in",
+            "Got them ✅ All 3 invoices were read correctly and are already loaded."
+          ],
+          [
+            "in",
+            "We’re only missing your rent invoice. Can you send it when you have it?"
+          ],
+          [
+            "out",
+            "Sure, I’ll send it tomorrow"
+          ]
         ],
         "faqQ": "Do my clients have to install anything?",
         "faqA": "No. They send their receipts on WhatsApp, like they already do, as a photo or PDF. We take care of the rest."
       }
     },
     {
-      "id": "inmobiliarias", "slug": "inmobiliarias",
-      "solutions": ["calificacion", "consultas", "cobranzas", "documentos"],
+      "id": "inmobiliarias",
+      "slug": "inmobiliarias",
+      "solutions": [
+        "calificacion",
+        "consultas",
+        "cobranzas",
+        "documentos"
+      ],
       "es": {
         "name": "Inmobiliarias",
         "metaTitle": "Automatización con WhatsApp para inmobiliarias — Velhtra",
@@ -440,11 +938,26 @@
         "p3t": "Alquileres atrasados y carpetas incompletas",
         "p3": "Reclamos de pago y pedidos de documentación que se repiten todos los meses.",
         "chat": [
-          ["out", "Hola, vi el departamento de Palermo en el portal"],
-          ["in", "¡Hola! Gracias por escribir. ¿Buscás para comprar o para alquilar, y para cuándo?"],
-          ["out", "Alquilar, para marzo. Hasta $600.000"],
-          ["in", "Perfecto. Tengo 3 opciones en tu rango en Palermo. Te las mando acá 👇"],
-          ["in", "¿Querés coordinar una visita el sábado por la mañana?"]
+          [
+            "out",
+            "Hola, vi el departamento de Palermo en el portal"
+          ],
+          [
+            "in",
+            "¡Hola! Gracias por escribir. ¿Buscás para comprar o para alquilar, y para cuándo?"
+          ],
+          [
+            "out",
+            "Alquilar, para marzo. Hasta $600.000"
+          ],
+          [
+            "in",
+            "Perfecto. Tengo 3 opciones en tu rango en Palermo. Te las mando acá 👇"
+          ],
+          [
+            "in",
+            "¿Querés coordinar una visita el sábado por la mañana?"
+          ]
         ],
         "faqQ": "¿Toma las consultas que llegan de los portales?",
         "faqA": "Sí. Cuando la consulta llega por mail o por integración, el asistente la recibe y le escribe al interesado por WhatsApp. En el diagnóstico confirmamos cómo te llegan hoy desde cada portal."
@@ -462,19 +975,40 @@
         "p3t": "Late rent and incomplete applications",
         "p3": "Payment reminders and document requests that repeat every month.",
         "chat": [
-          ["out", "Hi, I saw the Palermo apartment on the listing site"],
-          ["in", "Hi! Thanks for reaching out. Are you looking to buy or rent, and for when?"],
-          ["out", "Rent, for March. Up to $600,000"],
-          ["in", "Great. I have 3 options in your range in Palermo. Sending them here 👇"],
-          ["in", "Would you like to schedule a visit Saturday morning?"]
+          [
+            "out",
+            "Hi, I saw the Palermo apartment on the listing site"
+          ],
+          [
+            "in",
+            "Hi! Thanks for reaching out. Are you looking to buy or rent, and for when?"
+          ],
+          [
+            "out",
+            "Rent, for March. Up to $600,000"
+          ],
+          [
+            "in",
+            "Great. I have 3 options in your range in Palermo. Sending them here 👇"
+          ],
+          [
+            "in",
+            "Would you like to schedule a visit Saturday morning?"
+          ]
         ],
         "faqQ": "Does it pick up inquiries from listing sites?",
         "faqA": "Yes. When the inquiry arrives by email or through an integration, the assistant receives it and messages the lead on WhatsApp. During discovery we confirm how each site sends them to you today."
       }
     },
     {
-      "id": "gimnasios", "slug": "gimnasios",
-      "solutions": ["cobranzas", "reactivacion", "consultas", "turnos"],
+      "id": "gimnasios",
+      "slug": "gimnasios",
+      "solutions": [
+        "cobranzas",
+        "reactivacion",
+        "consultas",
+        "turnos"
+      ],
       "es": {
         "name": "Gimnasios",
         "metaTitle": "Automatización con WhatsApp para gimnasios y centros deportivos — Velhtra",
@@ -488,11 +1022,26 @@
         "p3t": "Consultas de precios y horarios a toda hora",
         "p3": "Las mismas preguntas, mientras en el salón hay gente que atender.",
         "chat": [
-          ["in", "Hola Sofi. Tu cuota de diciembre vence el viernes. Podés pagarla desde acá: link de pago 💳"],
-          ["out", "Listo, ya pagué"],
-          ["in", "¡Gracias! Pago recibido ✅ Te mandamos el comprobante por acá."],
-          ["out", "¿Hay lugar en funcional del jueves?"],
-          ["in", "Sí, quedan 4 lugares a las 19:00. ¿Te reservo uno?"]
+          [
+            "in",
+            "Hola Sofi. Tu cuota de diciembre vence el viernes. Podés pagarla desde acá: link de pago 💳"
+          ],
+          [
+            "out",
+            "Listo, ya pagué"
+          ],
+          [
+            "in",
+            "¡Gracias! Pago recibido ✅ Te mandamos el comprobante por acá."
+          ],
+          [
+            "out",
+            "¿Hay lugar en funcional del jueves?"
+          ],
+          [
+            "in",
+            "Sí, quedan 4 lugares a las 19:00. ¿Te reservo uno?"
+          ]
         ],
         "faqQ": "¿Puedo cobrar con Mercado Pago?",
         "faqA": "Sí. Los recordatorios incluyen el link de pago y, cuando el pago entra, se confirma automáticamente y se envía el comprobante."
@@ -510,15 +1059,37 @@
         "p3t": "Price and schedule questions at all hours",
         "p3": "The same questions, while there are people to look after on the floor.",
         "chat": [
-          ["in", "Hi Sofi. Your December fee is due Friday. You can pay it right here: payment link 💳"],
-          ["out", "Done, I paid"],
-          ["in", "Thanks! Payment received ✅ We’ll send your receipt here."],
-          ["out", "Any spots left in Thursday’s functional class?"],
-          ["in", "Yes, 4 spots left at 7:00 pm. Want me to book you one?"]
+          [
+            "in",
+            "Hi Sofi. Your December fee is due Friday. You can pay it right here: payment link 💳"
+          ],
+          [
+            "out",
+            "Done, I paid"
+          ],
+          [
+            "in",
+            "Thanks! Payment received ✅ We’ll send your receipt here."
+          ],
+          [
+            "out",
+            "Any spots left in Thursday’s functional class?"
+          ],
+          [
+            "in",
+            "Yes, 4 spots left at 7:00 pm. Want me to book you one?"
+          ]
         ],
         "faqQ": "Can I collect payments with Mercado Pago?",
         "faqA": "Yes. Reminders include the payment link and, when the payment comes in, it’s confirmed automatically and the receipt is sent."
       }
     }
+  ],
+  "categories": [
+    "atencion",
+    "crm",
+    "documentos",
+    "reportes",
+    "medida"
   ]
 }

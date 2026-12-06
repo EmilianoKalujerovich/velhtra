@@ -4,12 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Soluciones de automatización para PyMEs — Velhtra</title>
-<meta name="description" content="Catálogo de automatizaciones con WhatsApp e IA para PyMEs: menos turnos vacíos, cobranzas sin perseguir, consultas respondidas al instante y más. Filtrá por rubro." />
+<meta name="description" content="Catálogo de automatizaciones para PyMEs: atención por WhatsApp con IA, carga de facturas, CRM y seguimiento, reportes automáticos y software a medida. Filtrá por rubro o por tipo." />
 <link rel="canonical" href="https://velhtra.com/soluciones/" />
 <meta name="theme-color" content="#05060f" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Soluciones de automatización para PyMEs — Velhtra" />
-<meta property="og:description" content="Catálogo de automatizaciones con WhatsApp e IA para PyMEs: menos turnos vacíos, cobranzas sin perseguir, consultas respondidas al instante y más. Filtrá por rubro." />
+<meta property="og:description" content="Catálogo de automatizaciones para PyMEs: atención por WhatsApp con IA, carga de facturas, CRM y seguimiento, reportes automáticos y software a medida. Filtrá por rubro o por tipo." />
 <meta property="og:url" content="https://velhtra.com/soluciones/" />
 <meta property="og:image" content="https://velhtra.com/assets/logo.jpg" />
 <meta name="twitter:card" content="summary" />
@@ -76,20 +76,34 @@
       <nav class="crumbs rv" aria-label="Breadcrumb"><a href="../" data-i18n="crumb.home">Inicio</a><i>/</i><span aria-current="page" data-i18n="crumb.solutions">Soluciones</span></nav>
       <span class="eyebrow rv" data-i18n="cat.eyebrow">Soluciones</span>
       <h1 class="rv d1" data-i18n="cat.title">Elegí el problema. <em>Nosotros lo resolvemos.</em></h1>
-      <p class="sec-lead rv d2" data-i18n="cat.lead">Soluciones listas para configurar en tu negocio y conectar con las herramientas que ya usás. Filtrá por rubro para ver las que más te sirven.</p>
-      <div class="filter rv d3">
-        <div class="chips" role="group" data-i18n-attr="aria-label:cat.filterLabel" aria-label="Filtrar por rubro">
-          <button type="button" data-filter="all" class="on" aria-pressed="true" data-i18n="cat.all">Todas</button><button type="button" data-filter="clinicas" data-href="clinicas/" aria-pressed="false" data-i18n="ind.clinicas.name">Clínicas y consultorios</button><button type="button" data-filter="contables" data-href="estudios-contables/" aria-pressed="false" data-i18n="ind.contables.name">Estudios contables</button><button type="button" data-filter="inmobiliarias" data-href="inmobiliarias/" aria-pressed="false" data-i18n="ind.inmobiliarias.name">Inmobiliarias</button><button type="button" data-filter="gimnasios" data-href="gimnasios/" aria-pressed="false" data-i18n="ind.gimnasios.name">Gimnasios</button>
+      <p class="sec-lead rv d2" data-i18n="cat.lead">Soluciones listas para configurar en tu negocio y conectar con las herramientas que ya usás. Filtrá por rubro o por tipo para ver las que más te sirven.</p>
+      <div class="filters rv d3">
+        <div class="filter">
+          <span class="filter-label" data-i18n="cat.rubroLabel">Rubro</span>
+          <div class="chips" role="group" data-i18n-attr="aria-label:cat.rubroLabel" aria-label="Rubro">
+            <button type="button" data-filter-group="rubro" data-filter="all" class="on" aria-pressed="true" data-i18n="cat.all">Todas</button><button type="button" data-filter-group="rubro" data-filter="clinicas" data-href="clinicas/" class="" aria-pressed="false" data-i18n="ind.clinicas.name">Clínicas y consultorios</button><button type="button" data-filter-group="rubro" data-filter="contables" data-href="estudios-contables/" class="" aria-pressed="false" data-i18n="ind.contables.name">Estudios contables</button><button type="button" data-filter-group="rubro" data-filter="inmobiliarias" data-href="inmobiliarias/" class="" aria-pressed="false" data-i18n="ind.inmobiliarias.name">Inmobiliarias</button><button type="button" data-filter-group="rubro" data-filter="gimnasios" data-href="gimnasios/" class="" aria-pressed="false" data-i18n="ind.gimnasios.name">Gimnasios</button>
+          </div>
+        </div>
+        <div class="filter">
+          <span class="filter-label" data-i18n="cat.tipoLabel">Tipo</span>
+          <div class="chips" role="group" data-i18n-attr="aria-label:cat.tipoLabel" aria-label="Tipo">
+            <button type="button" data-filter-group="tipo" data-filter="all" class="on" aria-pressed="true" data-i18n="cat.allTypes">Todos</button><button type="button" data-filter-group="tipo" data-filter="atencion" class="" aria-pressed="false" data-i18n="type.atencion">Atención por WhatsApp</button><button type="button" data-filter-group="tipo" data-filter="crm" class="" aria-pressed="false" data-i18n="type.crm">CRM y seguimiento</button><button type="button" data-filter-group="tipo" data-filter="documentos" class="" aria-pressed="false" data-i18n="type.documentos">Facturas y documentos</button><button type="button" data-filter-group="tipo" data-filter="reportes" class="" aria-pressed="false" data-i18n="type.reportes">Reportes</button><button type="button" data-filter-group="tipo" data-filter="medida" class="" aria-pressed="false" data-i18n="type.medida">Software a medida</button>
+          </div>
         </div>
         <a class="ind-link" id="indLink" href="#" hidden><span data-i18n="cat.seeIndustry">Ver la página completa para este rubro</span> <span class="arr">→</span></a>
       </div>
     </div>
   </section>
 
-  <section class="block" style="padding-top:24px">
+  <section class="block" style="padding-top:24px" id="solGrid">
     <div class="wrap">
-      <div class="cards cols-2" id="solGrid" data-spotlight>
-        <article class="card sol rv" id="consultas" data-ind="*"><div class="card-in">
+      <div class="sol-group" data-group="atencion" id="tipo-atencion">
+        <div class="sol-group-head rv">
+          <h2 data-i18n="type.atencion">Atención por WhatsApp</h2>
+          <p class="sec-lead" data-i18n="type.atencion.lead">Tus clientes atendidos al instante, en su WhatsApp.</p>
+        </div>
+        <div class="cards cols-2" data-spotlight>
+        <article class="card sol rv" id="consultas" data-ind="*" data-cat="atencion"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></div><span class="tag" data-i18n="sol.consultas.tag">Todos los rubros</span></div>
           <h3 data-i18n="sol.consultas.title">Ninguna consulta sin respuesta</h3>
           <p class="problem" data-i18n="sol.consultas.problem">“Nos escriben a la noche o el fin de semana y, cuando respondemos, ya eligieron a otro.”</p>
@@ -99,7 +113,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.consultas.measure">Tiempo de primera respuesta y consultas atendidas fuera de horario.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="consultas"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv d1" id="turnos" data-ind="clinicas gimnasios"><div class="card-in">
+        <article class="card sol rv d1" id="turnos" data-ind="clinicas gimnasios" data-cat="atencion"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></svg></div><span class="tag" data-i18n="sol.turnos.tag">Consultorios · Clínicas · Gimnasios</span></div>
           <h3 data-i18n="sol.turnos.title">Menos turnos vacíos</h3>
           <p class="problem" data-i18n="sol.turnos.problem">“Los pacientes se olvidan, avisan tarde o directamente no vienen.”</p>
@@ -109,7 +123,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.turnos.measure">Ausentismo antes y después, y turnos recuperados por mes.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="turnos"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv" id="cobranzas" data-ind="contables inmobiliarias gimnasios"><div class="card-in">
+        <article class="card sol rv" id="cobranzas" data-ind="contables inmobiliarias gimnasios" data-cat="atencion"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 14.5h4"/></svg></div><span class="tag" data-i18n="sol.cobranzas.tag">Estudios · Inmobiliarias · Gimnasios</span></div>
           <h3 data-i18n="sol.cobranzas.title">Cobrá sin perseguir a nadie</h3>
           <p class="problem" data-i18n="sol.cobranzas.problem">“Me incomoda reclamar pagos y se me pasan los vencimientos.”</p>
@@ -119,17 +133,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.cobranzas.measure">Días promedio de cobro y deuda recuperada.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="cobranzas"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv d1" id="documentos" data-ind="contables inmobiliarias"><div class="card-in">
-          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h4"/></svg></div><span class="tag" data-i18n="sol.documentos.tag">Estudios contables · Abogados · Inmobiliarias</span></div>
-          <h3 data-i18n="sol.documentos.title">Documentación completa, sin perseguir</h3>
-          <p class="problem" data-i18n="sol.documentos.problem">“Todos los meses persigo a cada cliente para que me mande sus comprobantes.”</p>
-          <p data-i18n="sol.documentos.text">Pedimos cada documento por WhatsApp, revisamos que llegue completo y legible, lo archivamos donde corresponde y recordamos lo que falta.</p>
-          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
-          <ol class="how"><li data-i18n="sol.documentos.s1">Pedido automático de lo que corresponde a cada cliente y período.</li><li data-i18n="sol.documentos.s2">La IA revisa que el archivo sea el correcto y se lea bien. En las facturas, extrae los datos.</li><li data-i18n="sol.documentos.s3">Todo queda ordenado por cliente, y lo que falta se reclama solo.</li></ol>
-          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.documentos.measure">Legajos completos y días hasta tener toda la documentación.</p></div>
-          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="documentos"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
-        </div></article>
-        <article class="card sol rv" id="estado" data-ind="contables"><div class="card-in">
+        <article class="card sol rv d1" id="estado" data-ind="contables" data-cat="atencion"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div><span class="tag" data-i18n="sol.estado.tag">Estudios contables · Abogados · Gestorías</span></div>
           <h3 data-i18n="sol.estado.title">“¿Cómo va lo mío?”, respondido solo</h3>
           <p class="problem" data-i18n="sol.estado.problem">“Pierdo horas por día contestando en qué estado está cada trámite.”</p>
@@ -139,7 +143,16 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.estado.measure">Horas por semana ahorradas en consultas repetidas.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="estado"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv d1" id="calificacion" data-ind="inmobiliarias"><div class="card-in">
+        </div>
+      </div>
+
+      <div class="sol-group" data-group="crm" id="tipo-crm">
+        <div class="sol-group-head rv">
+          <h2 data-i18n="type.crm">CRM y seguimiento</h2>
+          <p class="sec-lead" data-i18n="type.crm.lead">Que ningún contacto se enfríe y cada cliente vuelva.</p>
+        </div>
+        <div class="cards cols-2" data-spotlight>
+        <article class="card sol rv" id="calificacion" data-ind="inmobiliarias" data-cat="crm"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 4.5h17l-6.5 8v6l-4 2v-8Z"/></svg></div><span class="tag" data-i18n="sol.calificacion.tag">Inmobiliarias · Concesionarias · Servicios</span></div>
           <h3 data-i18n="sol.calificacion.title">Solo clientes listos para avanzar</h3>
           <p class="problem" data-i18n="sol.calificacion.problem">“Pasamos el día respondiendo a gente que solo está mirando.”</p>
@@ -149,7 +162,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.calificacion.measure">Visitas agendadas y horas de tu equipo por operación.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="calificacion"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv" id="reactivacion" data-ind="clinicas gimnasios"><div class="card-in">
+        <article class="card sol rv d1" id="reactivacion" data-ind="clinicas gimnasios" data-cat="crm"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5L3 9"/><path d="M3 4v5h5"/><path d="M4 13a8 8 0 0 0 14.6 4.5L21 15"/><path d="M21 20v-5h-5"/></svg></div><span class="tag" data-i18n="sol.reactivacion.tag">Odontólogos · Estética · Gimnasios</span></div>
           <h3 data-i18n="sol.reactivacion.title">Clientes que vuelven</h3>
           <p class="problem" data-i18n="sol.reactivacion.problem">“Tenemos cientos de clientes que vinieron una vez y nunca más supimos de ellos.”</p>
@@ -159,7 +172,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.reactivacion.measure">Clientes que volvieron y lo que facturaron.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="reactivacion"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv d1" id="resenas" data-ind="clinicas"><div class="card-in">
+        <article class="card sol rv" id="resenas" data-ind="clinicas" data-cat="crm"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></svg></div><span class="tag" data-i18n="sol.resenas.tag">Todo negocio con atención al público</span></div>
           <h3 data-i18n="sol.resenas.title">Más reseñas en Google</h3>
           <p class="problem" data-i18n="sol.resenas.problem">“Los clientes contentos no dejan reseñas. Los que tuvieron un problema, sí.”</p>
@@ -169,7 +182,95 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.resenas.measure">Cantidad de reseñas y calificación promedio, mes a mes.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="resenas"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv" id="negocio" data-ind="*"><div class="card-in">
+        <article class="card sol rv d1" id="leads" data-ind="inmobiliarias gimnasios clinicas" data-cat="crm"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13.5 5.5 5h13L21 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19Z"/><path d="M3 13.5h5l1.5 2.5h5l1.5-2.5h5"/></svg></div><span class="tag" data-i18n="sol.leads.tag">Ventas · Inmobiliarias · Servicios</span></div>
+          <h3 data-i18n="sol.leads.title">Todos tus contactos, en un solo lugar</h3>
+          <p class="problem" data-i18n="sol.leads.problem">“Las consultas llegan por la web, Instagram, WhatsApp y mail, y algunas se pierden en el camino.”</p>
+          <p data-i18n="sol.leads.text">Juntamos los contactos que llegan por tu web, redes, WhatsApp, mail y portales en un solo CRM o planilla, sin duplicados. Cada uno se asigna a una persona, que recibe el aviso en el momento.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.leads.s1">Captura cada contacto nuevo, venga del canal que venga.</li><li data-i18n="sol.leads.s2">Evita duplicados y completa los datos que faltan.</li><li data-i18n="sol.leads.s3">Lo asigna a quien corresponde y le avisa por WhatsApp o mail al instante.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.leads.measure">Tiempo hasta el primer contacto y consultas que se perdían.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="leads"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv" id="seguimiento" data-ind="clinicas contables" data-cat="crm"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2.5 10.5 13.5"/><path d="m21.5 2.5-7 19-4-8-8-4Z"/></svg></div><span class="tag" data-i18n="sol.seguimiento.tag">Servicios · Odontólogos · Estudios</span></div>
+          <h3 data-i18n="sol.seguimiento.title">Ningún presupuesto sin seguimiento</h3>
+          <p class="problem" data-i18n="sol.seguimiento.problem">“Mandamos presupuestos y, si el cliente no responde, nadie vuelve a escribirle.”</p>
+          <p data-i18n="sol.seguimiento.text">Después de enviar un presupuesto, el seguimiento sale solo: un mensaje a los pocos días, otro más adelante, y un aviso a tu equipo cuando el cliente responde.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.seguimiento.s1">Registra cada presupuesto enviado y su fecha.</li><li data-i18n="sol.seguimiento.s2">Envía mensajes de seguimiento amables en los días que definas.</li><li data-i18n="sol.seguimiento.s3">Cuando el cliente responde, le avisa al vendedor. Si no avanza, queda marcado como perdido, con el motivo.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.seguimiento.measure">Porcentaje de presupuestos que se cierran.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="seguimiento"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv d1" id="prioridades" data-ind="inmobiliarias" data-cat="crm"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div><span class="tag" data-i18n="sol.prioridades.tag">Equipos de ventas · Distribuidoras · Servicios</span></div>
+          <h3 data-i18n="sol.prioridades.title">Tu equipo sabe a quién llamar hoy</h3>
+          <p class="problem" data-i18n="sol.prioridades.problem">“Cada vendedor arranca el día sin saber qué cliente atender primero.”</p>
+          <p data-i18n="sol.prioridades.text">Cada mañana, cada persona del equipo recibe su lista de clientes a contactar, con el motivo y la próxima acción: presupuestos por vencer, clientes que dejaron de comprar, cobros pendientes.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.prioridades.s1">Analiza tu CRM, tus ventas y tus cobros todas las noches.</li><li data-i18n="sol.prioridades.s2">Ordena los clientes por urgencia e ingreso en juego.</li><li data-i18n="sol.prioridades.s3">Envía a cada persona su lista del día, con el motivo y la acción sugerida.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.prioridades.measure">Acciones comerciales completadas y ventas recuperadas.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="prioridades"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        </div>
+      </div>
+
+      <div class="sol-group" data-group="documentos" id="tipo-documentos">
+        <div class="sol-group-head rv">
+          <h2 data-i18n="type.documentos">Facturas y documentos</h2>
+          <p class="sec-lead" data-i18n="type.documentos.lead">Lo administrativo, sin tipear ni perseguir a nadie.</p>
+        </div>
+        <div class="cards cols-2" data-spotlight>
+        <article class="card sol rv" id="documentos" data-ind="contables inmobiliarias" data-cat="documentos"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h4"/></svg></div><span class="tag" data-i18n="sol.documentos.tag">Estudios contables · Abogados · Inmobiliarias</span></div>
+          <h3 data-i18n="sol.documentos.title">Documentación completa, sin perseguir</h3>
+          <p class="problem" data-i18n="sol.documentos.problem">“Todos los meses persigo a cada cliente para que me mande sus comprobantes.”</p>
+          <p data-i18n="sol.documentos.text">Pedimos cada documento por WhatsApp, revisamos que llegue completo y legible, lo archivamos donde corresponde y recordamos lo que falta.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.documentos.s1">Pedido automático de lo que corresponde a cada cliente y período.</li><li data-i18n="sol.documentos.s2">La IA revisa que el archivo sea el correcto y se lea bien. En las facturas, extrae los datos.</li><li data-i18n="sol.documentos.s3">Todo queda ordenado por cliente, y lo que falta se reclama solo.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.documentos.measure">Legajos completos y días hasta tener toda la documentación.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="documentos"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv d1" id="facturas" data-ind="contables clinicas gimnasios" data-cat="documentos"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h14v19l-3-2-2.3 2-2.2-2-2.3 2-2.2-2-2 2Z"/><path d="M8.5 7.5h7M8.5 11.5h7M8.5 15.5h4"/></svg></div><span class="tag" data-i18n="sol.facturas.tag">Administración · Estudios contables · Comercios</span></div>
+          <h3 data-i18n="sol.facturas.title">Facturas cargadas sin tipear</h3>
+          <p class="problem" data-i18n="sol.facturas.problem">“Pasamos horas copiando facturas de proveedores al sistema, y siempre se escapa algún error.”</p>
+          <p data-i18n="sol.facturas.text">Las facturas de proveedores llegan por mail o WhatsApp y la IA las lee: proveedor, CUIT, importes, impuestos y vencimiento. Valida los datos, detecta duplicados y las carga donde corresponde.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.facturas.s1">Recibe facturas en PDF o foto, desde un mail o un WhatsApp dedicado.</li><li data-i18n="sol.facturas.s2">Extrae los datos, controla el CUIT y el CAE, y detecta facturas repetidas.</li><li data-i18n="sol.facturas.s3">Las carga en tu sistema o planilla y te muestra solo las que necesitan revisión.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.facturas.measure">Horas de carga manual y errores evitados por mes.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="facturas"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv" id="conciliacion" data-ind="contables gimnasios" data-cat="documentos"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-4-4"/><path d="M20 16H6l4 4"/></svg></div><span class="tag" data-i18n="sol.conciliacion.tag">Administración · Estudios contables · Gimnasios</span></div>
+          <h3 data-i18n="sol.conciliacion.title">Pagos conciliados solos</h3>
+          <p class="problem" data-i18n="sol.conciliacion.problem">“A fin de mes cruzamos a mano el banco con las facturas para saber quién pagó.”</p>
+          <p data-i18n="sol.conciliacion.text">Cruzamos automáticamente los movimientos del banco y de Mercado Pago con tus facturas y cobros. Lo que coincide queda conciliado; lo que no, te lo marcamos para revisar.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.conciliacion.s1">Toma los movimientos del banco y de Mercado Pago todos los días.</li><li data-i18n="sol.conciliacion.s2">Los empareja con facturas y cobros por importe, fecha y referencia.</li><li data-i18n="sol.conciliacion.s3">Te avisa solo de lo que no cierra: pagos sin factura o facturas impagas.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.conciliacion.measure">Días para cerrar el mes y diferencias sin identificar.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="conciliacion"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv d1" id="contratos" data-ind="inmobiliarias" data-cat="documentos"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5H6.5a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2H14L19.5 8v2.5"/><path d="M14 2.5V8h5.5"/><circle cx="17.5" cy="17.5" r="4"/><path d="M17.5 15.6v1.9l1.3 1"/></svg></div><span class="tag" data-i18n="sol.contratos.tag">Inmobiliarias · Estudios · PyMEs</span></div>
+          <h3 data-i18n="sol.contratos.title">Contratos y vencimientos bajo control</h3>
+          <p class="problem" data-i18n="sol.contratos.problem">“Nos enteramos de que un contrato venció o había que actualizarlo cuando ya era tarde.”</p>
+          <p data-i18n="sol.contratos.text">La IA lee tus contratos y extrae lo importante: partes, vencimientos, renovaciones y actualizaciones de precio. Te avisa con tiempo y prepara el aviso para la otra parte.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.contratos.s1">Subís los contratos, o los toma de tu carpeta, y la IA extrae fechas y condiciones.</li><li data-i18n="sol.contratos.s2">Arma un calendario con vencimientos, renovaciones y actualizaciones por índice.</li><li data-i18n="sol.contratos.s3">Te avisa antes de cada fecha y deja listo el mensaje para enviar.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.contratos.measure">Vencimientos y actualizaciones que se gestionan a tiempo.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="contratos"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        </div>
+      </div>
+
+      <div class="sol-group" data-group="reportes" id="tipo-reportes">
+        <div class="sol-group-head rv">
+          <h2 data-i18n="type.reportes">Reportes</h2>
+          <p class="sec-lead" data-i18n="type.reportes.lead">Los números de tu negocio, al día y sin planillas.</p>
+        </div>
+        <div class="cards cols-2" data-spotlight>
+        <article class="card sol rv" id="negocio" data-ind="*" data-cat="reportes"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3.5v17h17.5"/><path d="m7 15 4-4.5 3 3L20 7"/></svg></div><span class="tag" data-i18n="sol.negocio.tag">Dueños y gerentes</span></div>
           <h3 data-i18n="sol.negocio.title">Tu negocio, en un mensaje</h3>
           <p class="problem" data-i18n="sol.negocio.problem">“Para saber cómo venimos tengo que abrir tres sistemas y una planilla.”</p>
@@ -179,7 +280,80 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.negocio.measure">Horas de armado de reportes que dejás de invertir.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="negocio"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol sol-custom rv d1" data-ind="*"><div class="card-in">
+        <article class="card sol rv d1" id="tablero" data-ind="clinicas gimnasios inmobiliarias" data-cat="reportes"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="9" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="5" rx="1.5"/><rect x="13.5" y="11" width="7.5" height="10" rx="1.5"/><rect x="3" y="15" width="7.5" height="6" rx="1.5"/></svg></div><span class="tag" data-i18n="sol.tablero.tag">Dueños y gerentes</span></div>
+          <h3 data-i18n="sol.tablero.title">Tus números, en un tablero en vivo</h3>
+          <p class="problem" data-i18n="sol.tablero.problem">“Para ver cómo va el mes, alguien tiene que pasar dos días armando una planilla.”</p>
+          <p data-i18n="sol.tablero.text">Conectamos tus sistemas y planillas en un tablero que se actualiza solo: ventas, cobros, turnos, stock y lo que necesites ver. Desde la compu o el celular.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.tablero.s1">Conectamos tus fuentes: facturación, agenda, banco, planillas o tienda online.</li><li data-i18n="sol.tablero.s2">Definimos con vos los indicadores que importan para tu negocio.</li><li data-i18n="sol.tablero.s3">El tablero se actualiza solo y lo ves cuando quieras, también desde el celular.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.tablero.measure">Horas de armado de reportes y decisiones tomadas con datos al día.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="tablero"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv" id="alertas" data-ind="gimnasios clinicas" data-cat="reportes"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15Z"/><path d="M10 21h4"/></svg></div><span class="tag" data-i18n="sol.alertas.tag">Dueños y gerentes · Comercios</span></div>
+          <h3 data-i18n="sol.alertas.title">Enterate antes de que sea un problema</h3>
+          <p class="problem" data-i18n="sol.alertas.problem">“Nos dimos cuenta de que las ventas venían cayendo cuando ya había pasado un mes.”</p>
+          <p data-i18n="sol.alertas.text">Definimos con vos qué es normal en tu negocio y te avisamos por WhatsApp apenas algo se sale de eso: ventas que caen, stock bajo, un cliente grande que dejó de comprar o una caja que no alcanza.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.alertas.s1">Revisa tus datos todos los días, sin que nadie tenga que mirar.</li><li data-i18n="sol.alertas.s2">Detecta lo que se sale de lo normal, según las reglas que definimos con vos.</li><li data-i18n="sol.alertas.s3">Te avisa al instante, con el dato y el contexto para decidir.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.alertas.measure">Problemas detectados a tiempo.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="alertas"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv d1" id="informes" data-ind="inmobiliarias contables" data-cat="reportes"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5"/><path d="M8.5 17.5v-3M12 17.5V12M15.5 17.5v-2"/></svg></div><span class="tag" data-i18n="sol.informes.tag">Agencias · Estudios · Inmobiliarias</span></div>
+          <h3 data-i18n="sol.informes.title">Informes a tus clientes, sin armarlos</h3>
+          <p class="problem" data-i18n="sol.informes.problem">“Todos los meses armamos a mano el informe de cada cliente, y nos lleva días.”</p>
+          <p data-i18n="sol.informes.text">El informe periódico de cada cliente se arma solo con tus datos: números, avances y novedades, con tu marca. Lo revisás en minutos y se envía en fecha.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.informes.s1">Toma los datos de cada cliente de tus sistemas y planillas.</li><li data-i18n="sol.informes.s2">Arma el informe con tu diseño y un resumen redactado con IA.</li><li data-i18n="sol.informes.s3">Te lo deja para revisar y lo envía por mail o WhatsApp en la fecha acordada.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.informes.measure">Horas por informe y entregas en fecha.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="informes"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        </div>
+      </div>
+
+      <div class="sol-group" data-group="medida" id="tipo-medida">
+        <div class="sol-group-head rv">
+          <h2 data-i18n="type.medida">Software a medida</h2>
+          <p class="sec-lead" data-i18n="type.medida.lead">Cuando la herramienta que necesitás no existe, la construimos.</p>
+        </div>
+        <div class="cards cols-2" data-spotlight>
+        <article class="card sol rv" id="portal" data-ind="contables inmobiliarias" data-cat="medida"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 8.5h19M6 6.3h.01M8.5 6.3h.01"/><circle cx="12" cy="13" r="2"/><path d="M8.5 17.5a3.5 3.5 0 0 1 7 0"/></svg></div><span class="tag" data-i18n="sol.portal.tag">Estudios · Inmobiliarias · Servicios</span></div>
+          <h3 data-i18n="sol.portal.title">Tu propio portal de clientes</h3>
+          <p class="problem" data-i18n="sol.portal.problem">“Los clientes nos piden por mail documentos que ya les mandamos tres veces.”</p>
+          <p data-i18n="sol.portal.text">Un portal con tu marca donde cada cliente entra con su usuario, ve en qué está lo suyo, descarga documentos y facturas, y sube lo que te falta.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.portal.s1">Cada cliente entra con su usuario, desde la compu o el celular.</li><li data-i18n="sol.portal.s2">Ve su estado, sus documentos, facturas y novedades, siempre actualizados.</li><li data-i18n="sol.portal.s3">Sube archivos y hace pedidos, que te llegan ordenados.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.portal.measure">Consultas y pedidos de documentos que dejan de llegarte.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="portal"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv d1" id="integraciones" data-ind="gimnasios" data-cat="medida"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2.5v5M15 2.5v5"/><path d="M6.5 7.5h11V11a5.5 5.5 0 0 1-11 0Z"/><path d="M12 16.5v5"/></svg></div><span class="tag" data-i18n="sol.integraciones.tag">Comercios · E‑commerce · PyMEs</span></div>
+          <h3 data-i18n="sol.integraciones.title">Tus sistemas, hablando entre sí</h3>
+          <p class="problem" data-i18n="sol.integraciones.problem">“Cargamos los mismos datos en tres sistemas distintos, y nunca coinciden.”</p>
+          <p data-i18n="sol.integraciones.text">Conectamos las herramientas que ya usás para que los datos pasen solos de una a otra: tienda online, facturación, stock, CRM y planillas. Se cargan una vez y quedan iguales en todos lados.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.integraciones.s1">Relevamos qué sistemas usás y por dónde pasan los datos hoy.</li><li data-i18n="sol.integraciones.s2">Los conectamos con integraciones a medida, sin cambiar tus herramientas.</li><li data-i18n="sol.integraciones.s3">Monitoreamos que todo siga sincronizado y te avisamos si algo falla.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.integraciones.measure">Datos que dejan de cargarse dos veces y errores evitados.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="integraciones"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        <article class="card sol rv" id="planilla" data-ind="clinicas contables" data-cat="medida"><div class="card-in">
+          <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 15h18M9 4v16"/></svg></div><span class="tag" data-i18n="sol.planilla.tag">Todo negocio que vive en Excel</span></div>
+          <h3 data-i18n="sol.planilla.title">Adiós a la planilla gigante</h3>
+          <p class="problem" data-i18n="sol.planilla.problem">“Todo el negocio depende de una planilla que tocan cinco personas y nadie se anima a cambiar.”</p>
+          <p data-i18n="sol.planilla.text">Convertimos esa planilla de la que depende todo en una aplicación simple: cada persona ve y carga solo lo suyo, con formularios, permisos e historial de cambios.</p>
+          <div class="sol-label" data-i18n="card.how">Cómo funciona</div>
+          <ol class="how"><li data-i18n="sol.planilla.s1">Entendemos cómo usa tu equipo la planilla hoy y qué problemas trae.</li><li data-i18n="sol.planilla.s2">Diseñamos una aplicación a medida, simple de usar, que respeta tu forma de trabajar.</li><li data-i18n="sol.planilla.s3">Migramos tus datos y la dejamos funcionando, con soporte.</li></ol>
+          <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.planilla.measure">Errores de carga, tiempo por tarea y dependencia de una sola persona.</p></div>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="planilla"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+        </div>
+      </div>
+
+      <div class="cards cols-2 sol-custom-wrap" data-spotlight>
+        <article class="card sol sol-custom rv" data-ind="*"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div></div>
           <h3 data-i18n="sol.custom.title">¿No encontrás lo que necesitás?</h3>
           <p data-i18n="sol.custom.text">Lo diseñamos a medida: portales, paneles e integraciones con las herramientas que ya usás.</p>

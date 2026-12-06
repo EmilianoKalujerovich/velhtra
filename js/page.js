@@ -58,36 +58,50 @@
   document.querySelectorAll('.rv').forEach(n => io.observe(n));
   const reveal = el => { el.classList.add('in'); io.unobserve(el); };
 
-  // Filtro por rubro del catálogo (?rubro=clinicas también funciona como link directo)
+  // Filtros del catálogo: rubro y tipo se combinan (?rubro=clinicas&tipo=crm también funciona como link directo)
   const grid = document.getElementById('solGrid');
   if (grid) {
-    const chips = [...document.querySelectorAll('[data-filter]')];
+    const chips = [...document.querySelectorAll('[data-filter-group]')];
     const indLink = document.getElementById('indLink');
-    function filter(id, push){
+    const state = {rubro: 'all', tipo: 'all'};
+    function render(push){
       chips.forEach(c => {
-        const on = c.dataset.filter === id;
+        const on = state[c.dataset.filterGroup] === c.dataset.filter;
         c.classList.toggle('on', on);
         c.setAttribute('aria-pressed', on);
-        if (on && indLink) {
+        if (on && c.dataset.filterGroup === 'rubro' && indLink) {
           indLink.hidden = !c.dataset.href;
           if (c.dataset.href) indLink.href = c.dataset.href;
         }
       });
-      grid.querySelectorAll('.card').forEach(card => {
-        const tags = (card.dataset.ind || '').split(' ');
-        const show = id === 'all' || tags.includes('*') || tags.includes(id);
-        card.hidden = !show;
-        if (show) reveal(card);
+      grid.querySelectorAll('.sol-group').forEach(group => {
+        const typeOk = state.tipo === 'all' || group.dataset.group === state.tipo;
+        let visible = 0;
+        group.querySelectorAll('.card').forEach(card => {
+          const tags = (card.dataset.ind || '').split(' ');
+          const show = typeOk && (state.rubro === 'all' || tags.includes('*') || tags.includes(state.rubro));
+          card.hidden = !show;
+          if (show) { visible++; reveal(card); }
+        });
+        group.hidden = !visible;
+        if (visible) group.querySelectorAll('.rv').forEach(reveal);
       });
       if (push) {
         const url = new URL(location.href);
-        if (id === 'all') url.searchParams.delete('rubro'); else url.searchParams.set('rubro', id);
+        Object.keys(state).forEach(k => {
+          if (state[k] === 'all') url.searchParams.delete(k); else url.searchParams.set(k, state[k]);
+        });
+        url.hash = '';
         history.replaceState(null, '', url);
       }
     }
-    chips.forEach(c => c.addEventListener('click', () => filter(c.dataset.filter, true)));
-    const start = new URLSearchParams(location.search).get('rubro');
-    if (start && chips.some(c => c.dataset.filter === start)) filter(start, false);
+    chips.forEach(c => c.addEventListener('click', () => { state[c.dataset.filterGroup] = c.dataset.filter; render(true); }));
+    const params = new URLSearchParams(location.search);
+    Object.keys(state).forEach(k => {
+      const v = params.get(k);
+      if (v && chips.some(c => c.dataset.filterGroup === k && c.dataset.filter === v)) state[k] = v;
+    });
+    if (state.rubro !== 'all' || state.tipo !== 'all') render(false);
   }
 
   // Al llegar con #solucion, la tarjeta se ve aunque la animación de revelado no haya corrido

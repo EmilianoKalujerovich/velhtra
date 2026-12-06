@@ -98,7 +98,7 @@
       <h2 class="rv d1" data-i18n="ind.bundleTitle">Las soluciones que mejor <em>funcionan en tu rubro.</em></h2>
       <p class="sec-lead rv d2" data-i18n="ind.bundleLead">Podés empezar por una y sumar las demás cuando quieras. Todas comparten el mismo asistente en tu WhatsApp.</p>
       <div class="cards cols-2" data-spotlight>
-        <article class="card sol rv" id="cobranzas"><div class="card-in">
+        <article class="card sol rv" id="cobranzas" data-cat="atencion"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 14.5h4"/></svg></div><span class="tag" data-i18n="sol.cobranzas.tag">Estudios · Inmobiliarias · Gimnasios</span></div>
           <h3 data-i18n="sol.cobranzas.title">Cobrá sin perseguir a nadie</h3>
           <p class="problem" data-i18n="sol.cobranzas.problem">“Me incomoda reclamar pagos y se me pasan los vencimientos.”</p>
@@ -108,7 +108,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.cobranzas.measure">Días promedio de cobro y deuda recuperada.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="cobranzas"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv d1" id="reactivacion"><div class="card-in">
+        <article class="card sol rv d1" id="reactivacion" data-cat="crm"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5L3 9"/><path d="M3 4v5h5"/><path d="M4 13a8 8 0 0 0 14.6 4.5L21 15"/><path d="M21 20v-5h-5"/></svg></div><span class="tag" data-i18n="sol.reactivacion.tag">Odontólogos · Estética · Gimnasios</span></div>
           <h3 data-i18n="sol.reactivacion.title">Clientes que vuelven</h3>
           <p class="problem" data-i18n="sol.reactivacion.problem">“Tenemos cientos de clientes que vinieron una vez y nunca más supimos de ellos.”</p>
@@ -118,7 +118,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.reactivacion.measure">Clientes que volvieron y lo que facturaron.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="reactivacion"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv" id="consultas"><div class="card-in">
+        <article class="card sol rv" id="consultas" data-cat="atencion"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></div><span class="tag" data-i18n="sol.consultas.tag">Todos los rubros</span></div>
           <h3 data-i18n="sol.consultas.title">Ninguna consulta sin respuesta</h3>
           <p class="problem" data-i18n="sol.consultas.problem">“Nos escriben a la noche o el fin de semana y, cuando respondemos, ya eligieron a otro.”</p>
@@ -128,7 +128,7 @@
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.consultas.measure">Tiempo de primera respuesta y consultas atendidas fuera de horario.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="consultas"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
         </div></article>
-        <article class="card sol rv d1" id="turnos"><div class="card-in">
+        <article class="card sol rv d1" id="turnos" data-cat="atencion"><div class="card-in">
           <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></svg></div><span class="tag" data-i18n="sol.turnos.tag">Consultorios · Clínicas · Gimnasios</span></div>
           <h3 data-i18n="sol.turnos.title">Menos turnos vacíos</h3>
           <p class="problem" data-i18n="sol.turnos.problem">“Los pacientes se olvidan, avisan tarde o directamente no vienen.”</p>
@@ -137,6 +137,52 @@
           <ol class="how"><li data-i18n="sol.turnos.s1">Recordatorio 24 a 48 horas antes, con confirmación en un toque.</li><li data-i18n="sol.turnos.s2">Si no puede venir, elige otro horario sin tener que llamar.</li><li data-i18n="sol.turnos.s3">El turno que se libera se ofrece solo a la lista de espera.</li></ol>
           <div class="measure"><span class="sol-label" data-i18n="card.measure">Qué medimos</span><p data-i18n="sol.turnos.measure">Ausentismo antes y después, y turnos recuperados por mes.</p></div>
           <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="turnos"><span data-i18n="card.cta">Quiero esta solución</span> <span class="arr">→</span></button>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="block" style="padding-top:40px">
+    <div class="wrap">
+      <span class="eyebrow rv" data-i18n="ind.moreEyebrow">Y además</span>
+      <h2 class="rv d1" data-i18n="ind.moreTitle">Más soluciones <em>para tu rubro.</em></h2>
+      <div class="cards more-cards" data-spotlight>
+        <article class="card rv"><div class="card-in">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13.5 5.5 5h13L21 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19Z"/><path d="M3 13.5h5l1.5 2.5h5l1.5-2.5h5"/></svg></div>
+          <h3 data-i18n="sol.leads.title">Todos tus contactos, en un solo lugar</h3>
+          <p data-i18n="sol.leads.short">Juntamos los contactos de todos tus canales en un solo lugar, los asignamos y avisamos a la persona indicada en el momento.</p>
+          <a href="../../soluciones/#leads" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
+        </div></article>
+        <article class="card rv d1"><div class="card-in">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h14v19l-3-2-2.3 2-2.2-2-2.3 2-2.2-2-2 2Z"/><path d="M8.5 7.5h7M8.5 11.5h7M8.5 15.5h4"/></svg></div>
+          <h3 data-i18n="sol.facturas.title">Facturas cargadas sin tipear</h3>
+          <p data-i18n="sol.facturas.short">Las facturas llegan por mail o WhatsApp, la IA las lee, las valida y las carga en tu sistema o planilla.</p>
+          <a href="../../soluciones/#facturas" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
+        </div></article>
+        <article class="card rv d2"><div class="card-in">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-4-4"/><path d="M20 16H6l4 4"/></svg></div>
+          <h3 data-i18n="sol.conciliacion.title">Pagos conciliados solos</h3>
+          <p data-i18n="sol.conciliacion.short">Cruzamos los movimientos del banco y de Mercado Pago con tus facturas, y te mostramos solo lo que no cierra.</p>
+          <a href="../../soluciones/#conciliacion" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
+        </div></article>
+        <article class="card rv"><div class="card-in">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="9" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="5" rx="1.5"/><rect x="13.5" y="11" width="7.5" height="10" rx="1.5"/><rect x="3" y="15" width="7.5" height="6" rx="1.5"/></svg></div>
+          <h3 data-i18n="sol.tablero.title">Tus números, en un tablero en vivo</h3>
+          <p data-i18n="sol.tablero.short">Un tablero que se actualiza solo con ventas, cobros, turnos o stock. Sin armar planillas.</p>
+          <a href="../../soluciones/#tablero" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
+        </div></article>
+        <article class="card rv d1"><div class="card-in">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15Z"/><path d="M10 21h4"/></svg></div>
+          <h3 data-i18n="sol.alertas.title">Enterate antes de que sea un problema</h3>
+          <p data-i18n="sol.alertas.short">Te avisamos por WhatsApp cuando algo se sale de lo normal: ventas que caen, stock bajo o un cliente importante que dejó de comprar.</p>
+          <a href="../../soluciones/#alertas" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
+        </div></article>
+        <article class="card rv d2"><div class="card-in">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2.5v5M15 2.5v5"/><path d="M6.5 7.5h11V11a5.5 5.5 0 0 1-11 0Z"/><path d="M12 16.5v5"/></svg></div>
+          <h3 data-i18n="sol.integraciones.title">Tus sistemas, hablando entre sí</h3>
+          <p data-i18n="sol.integraciones.short">Conectamos tus herramientas para que los datos se carguen una sola vez: tienda, facturación, stock y planillas.</p>
+          <a href="../../soluciones/#integraciones" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
         </div></article>
       </div>
     </div>

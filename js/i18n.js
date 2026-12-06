@@ -18,7 +18,6 @@
 
       'home.sol.lead': 'Las tres soluciones que más cambian el día a día de una PyME. Y hay más, para cada rubro.',
       'home.sol.all': 'Ver todas las soluciones',
-      'home.sol.also': 'También hacemos carga de facturas, reportes, CRM y software a medida.',
       'home.sol.byIndustry': 'Soluciones por rubro',
       'footer.allSolutions': 'Todas las soluciones',
 
@@ -125,7 +124,6 @@
 
       'home.sol.lead': 'The three solutions that change a small business’s day the most. And there are more, for every industry.',
       'home.sol.all': 'See all solutions',
-      'home.sol.also': 'We also do invoice processing, reports, CRM and custom software.',
       'home.sol.byIndustry': 'Solutions by industry',
       'footer.allSolutions': 'All solutions',
 

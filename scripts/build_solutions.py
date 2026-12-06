@@ -29,6 +29,18 @@ ICONS = {
     'star': '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/>',
     'chart': '<path d="M3 3.5v17h17.5"/><path d="m7 15 4-4.5 3 3L20 7"/>',
     'code': '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>',
+    'receipt': '<path d="M5 2.5h14v19l-3-2-2.3 2-2.2-2-2.3 2-2.2-2-2 2Z"/><path d="M8.5 7.5h7M8.5 11.5h7M8.5 15.5h4"/>',
+    'swap': '<path d="M4 8h14l-4-4"/><path d="M20 16H6l4 4"/>',
+    'docclock': '<path d="M12 21.5H6.5a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2H14L19.5 8v2.5"/><path d="M14 2.5V8h5.5"/><circle cx="17.5" cy="17.5" r="4"/><path d="M17.5 15.6v1.9l1.3 1"/>',
+    'inbox': '<path d="M3 13.5 5.5 5h13L21 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19Z"/><path d="M3 13.5h5l1.5 2.5h5l1.5-2.5h5"/>',
+    'send': '<path d="M21.5 2.5 10.5 13.5"/><path d="m21.5 2.5-7 19-4-8-8-4Z"/>',
+    'target': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
+    'grid': '<rect x="3" y="3" width="7.5" height="9" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="5" rx="1.5"/><rect x="13.5" y="11" width="7.5" height="10" rx="1.5"/><rect x="3" y="15" width="7.5" height="6" rx="1.5"/>',
+    'bell': '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15Z"/><path d="M10 21h4"/>',
+    'docchart': '<path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5"/><path d="M8.5 17.5v-3M12 17.5V12M15.5 17.5v-2"/>',
+    'browser': '<rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 8.5h19M6 6.3h.01M8.5 6.3h.01"/><circle cx="12" cy="13" r="2"/><path d="M8.5 17.5a3.5 3.5 0 0 1 7 0"/>',
+    'plug': '<path d="M9 2.5v5M15 2.5v5"/><path d="M6.5 7.5h11V11a5.5 5.5 0 0 1-11 0Z"/><path d="M12 16.5v5"/>',
+    'table': '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 15h18M9 4v16"/>',
 }
 
 
@@ -218,6 +230,7 @@ def sol_card(p, s, data_ind='', delay=''):
     sid = s['id']
     k = lambda f: f'sol.{sid}.{f}'
     di = f' data-ind="{data_ind}"' if data_ind is not None else ''
+    di += f' data-cat="{s["cat"]}"'
     return f'''        <article class="card sol rv{delay}" id="{sid}"{di}><div class="card-in">
           <div class="sol-head"><div class="ico">{svg(s["icon"])}</div>{p.t(k("tag"), cls="tag")}</div>
           {p.t(k("title"), "h3")}
@@ -253,21 +266,49 @@ def crumbs(p, R, items):
 
 # ---------- páginas ----------
 
-def catalog(p, data):
-    R = '../'
-    ind_of = {}
+def industry_tags(data):
+    """Rubros en los que aparece cada solución al filtrar: su paquete principal más los extra que declara."""
+    tags = {}
     for ind in data['industries']:
         for sid in ind['solutions']:
-            ind_of.setdefault(sid, []).append(ind['id'])
-    chips = [f'<button type="button" data-filter="all" class="on" aria-pressed="true" data-i18n="cat.all">{p.es["cat.all"]}</button>']
-    for ind in data['industries']:
-        chips.append(f'<button type="button" data-filter="{ind["id"]}" data-href="{ind["slug"]}/" aria-pressed="false" '
-                     f'data-i18n="ind.{ind["id"]}.name">{iname(p, ind)}</button>')
-    cards = ''
-    for n, s in enumerate(data['solutions']):
-        tags = '*' if s.get('all') else ' '.join(ind_of.get(s['id'], []))
-        cards += sol_card(p, s, tags, f' d{n % 2}' if n % 2 else '')
-    cards += custom_card(p, ' d1')
+            tags.setdefault(sid, []).append(ind['id'])
+    for sol in data['solutions']:
+        for iid in sol.get('industries', []):
+            if iid not in tags.setdefault(sol['id'], []):
+                tags[sol['id']].append(iid)
+    return tags
+
+
+def catalog(p, data):
+    R = '../'
+    tags = industry_tags(data)
+
+    def chip(group, value, key, href=''):
+        on = value == 'all'
+        h = f' data-href="{href}"' if href else ''
+        return (f'<button type="button" data-filter-group="{group}" data-filter="{value}"{h} '
+                f'class="{"on" if on else ""}" aria-pressed="{"true" if on else "false"}" data-i18n="{key}">{p.es[key]}</button>')
+
+    rubro_chips = [chip('rubro', 'all', 'cat.all')] + [
+        chip('rubro', ind['id'], f'ind.{ind["id"]}.name', ind['slug'] + '/') for ind in data['industries']]
+    tipo_chips = [chip('tipo', 'all', 'cat.allTypes')] + [chip('tipo', c, f'type.{c}') for c in data['categories']]
+
+    groups = ''
+    for c in data['categories']:
+        sols = [x for x in data['solutions'] if x['cat'] == c]
+        cards = ''.join(
+            sol_card(p, x, '*' if x.get('all') else ' '.join(tags.get(x['id'], [])), f' d{n % 2}' if n % 2 else '')
+            for n, x in enumerate(sols))
+        groups += f'''
+      <div class="sol-group" data-group="{c}" id="tipo-{c}">
+        <div class="sol-group-head rv">
+          {p.t(f"type.{c}", "h2")}
+          {p.t(f"type.{c}.lead", "p", "sec-lead")}
+        </div>
+        <div class="cards cols-2" data-spotlight>
+{cards}        </div>
+      </div>
+'''
     body = f'''
 <main id="top">
   <section class="page-hero">
@@ -276,19 +317,28 @@ def catalog(p, data):
       <span class="eyebrow rv" data-i18n="cat.eyebrow">{p.es["cat.eyebrow"]}</span>
       <h1 class="rv d1" data-i18n="cat.title">{p.es["cat.title"]}</h1>
       <p class="sec-lead rv d2" data-i18n="cat.lead">{p.es["cat.lead"]}</p>
-      <div class="filter rv d3">
-        <div class="chips" role="group" data-i18n-attr="aria-label:cat.filterLabel" aria-label="{attr(p.es["cat.filterLabel"])}">
-          {"".join(chips)}
+      <div class="filters rv d3">
+        <div class="filter">
+          {p.t("cat.rubroLabel", "span", "filter-label")}
+          <div class="chips" role="group" data-i18n-attr="aria-label:cat.rubroLabel" aria-label="{attr(p.es["cat.rubroLabel"])}">
+            {"".join(rubro_chips)}
+          </div>
+        </div>
+        <div class="filter">
+          {p.t("cat.tipoLabel", "span", "filter-label")}
+          <div class="chips" role="group" data-i18n-attr="aria-label:cat.tipoLabel" aria-label="{attr(p.es["cat.tipoLabel"])}">
+            {"".join(tipo_chips)}
+          </div>
         </div>
         <a class="ind-link" id="indLink" href="#" hidden><span data-i18n="cat.seeIndustry">{p.es["cat.seeIndustry"]}</span> <span class="arr">→</span></a>
       </div>
     </div>
   </section>
 
-  <section class="block" style="padding-top:24px">
-    <div class="wrap">
-      <div class="cards cols-2" id="solGrid" data-spotlight>
-{cards}      </div>
+  <section class="block" style="padding-top:24px" id="solGrid">
+    <div class="wrap">{groups}
+      <div class="cards cols-2 sol-custom-wrap" data-spotlight>
+{custom_card(p)}      </div>
     </div>
   </section>
 {final_cta(p, R)}</main>
@@ -305,6 +355,25 @@ def industry(p, data, ind):
         f'<div class="pain rv d{n}"><span class="pain-n">0{n}</span>{p.t(k(f"p{n}t"), "h3")}{p.t(k(f"p{n}"), "p")}</div>'
         for n in (1, 2, 3))
     cards = ''.join(sol_card(p, by_id[sid], None, f' d{n % 2}' if n % 2 else '') for n, sid in enumerate(ind['solutions']))
+    extra = [x for x in data['solutions'] if iid in x.get('industries', []) and x['id'] not in ind['solutions']]
+    more_cards = ''.join(
+        f'''        <article class="card rv{f' d{n % 3}' if n % 3 else ''}"><div class="card-in">
+          <div class="ico">{svg(x["icon"])}</div>
+          {p.t(f"sol.{x['id']}.title", "h3")}
+          {p.t(f"sol.{x['id']}.short", "p")}
+          <a href="{R}soluciones/#{x['id']}" class="more"><span data-i18n="card.more">{p.es["card.more"]}</span> <span class="arr">→</span></a>
+        </div></article>
+''' for n, x in enumerate(extra))
+    more = f'''
+  <section class="block" style="padding-top:40px">
+    <div class="wrap">
+      <span class="eyebrow rv" data-i18n="ind.moreEyebrow">{p.es["ind.moreEyebrow"]}</span>
+      <h2 class="rv d1" data-i18n="ind.moreTitle">{p.es["ind.moreTitle"]}</h2>
+      <div class="cards more-cards" data-spotlight>
+{more_cards}      </div>
+    </div>
+  </section>
+''' if extra else ''
     chat = ''.join(
         f'<div class="msg {side}" data-i18n="{k(f"chat{n}")}">{msg}</div>'
         for n, (side, msg) in enumerate(ind['es']['chat'], 1))
@@ -348,6 +417,7 @@ def industry(p, data, ind):
     </div>
   </section>
 
+{more}
   <section class="block" style="padding-top:40px">
     <div class="wrap chat-sec">
       <div>

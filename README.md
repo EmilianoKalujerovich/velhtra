@@ -32,6 +32,9 @@ python3 scripts/build_solutions.py
 ```
 
 El deploy sigue sin build: los archivos generados se suben tal cual. Para sumar una solución o un rubro, agregalo al JSON (en los dos idiomas) y volvé a correr el script.
+
+Cada solución tiene una categoría (`cat`: atencion, crm, documentos, reportes o medida), que define en qué grupo del catálogo aparece y su filtro por tipo.
+Para el filtro por rubro cuenta el paquete de cada rubro (`industries[].solutions`, que se muestra completo en su página) más los rubros extra que declare la solución en `industries`; esos extra aparecen en la sección "Más soluciones para tu rubro". `"all": true` la muestra en todos los rubros.
 Las 3 tarjetas de la home están escritas a mano en `index.html`, pero toman el texto de las mismas claves (`sol.<id>.*`).
 
 ## Verlo localmente
