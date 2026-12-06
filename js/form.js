@@ -18,8 +18,21 @@ const FORM_ENDPOINT = FORMSPREE_ID ? `https://formspree.io/f/${FORMSPREE_ID}` : 
   const counter = document.getElementById('msgCounter');
   let lastFocus = null;
 
-  function open(){
+  // Si se abre desde una solución (data-demo-sol), el mensaje arranca diciendo cuál le interesa
+  function prefill(trigger){
+    const sol = trigger && trigger.dataset.demoSol;
+    const msg = form.elements.message;
+    // Solo se pisa un mensaje vacío o uno que pusimos nosotros, nunca lo que escribió la persona
+    if (!sol || (msg.value.trim() && msg.value !== lastPrefill)) return;
+    const title = i18n.t(`sol.${sol}.title`).replace(/<[^>]+>/g, '');
+    msg.value = lastPrefill = i18n.t('form.interest').replace('{x}', title);
+    updateCounter();
+  }
+  let lastPrefill = '';
+
+  function open(trigger){
     lastFocus = document.activeElement;
+    prefill(trigger);
     modal.hidden = false;
     requestAnimationFrame(() => modal.classList.add('open'));
     document.body.classList.add('modal-open');
@@ -40,7 +53,8 @@ const FORM_ENDPOINT = FORMSPREE_ID ? `https://formspree.io/f/${FORMSPREE_ID}` : 
   }
 
   document.addEventListener('click', e => {
-    if (e.target.closest('[data-open-demo]')) { e.preventDefault(); open(); }
+    const trigger = e.target.closest('[data-open-demo]');
+    if (trigger) { e.preventDefault(); open(trigger); }
     else if (e.target.closest('[data-close-demo]')) close();
   });
   document.addEventListener('keydown', e => {

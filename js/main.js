@@ -1,29 +1,7 @@
 (function(){
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-
-  // Header al scrollear
-  const hdr = document.getElementById('hdr');
-  const onScrollHdr = () => hdr.classList.toggle('scrolled', scrollY > 20);
-  addEventListener('scroll', onScrollHdr, {passive:true}); onScrollHdr();
-
   const i18n = window.velhtraI18n;
-
-  // Menú mobile
-  const burger = document.getElementById('burger');
-  const mobileMenu = document.getElementById('mobileMenu');
-  function setMenu(open){
-    burger.setAttribute('aria-expanded', open);
-    burger.setAttribute('aria-label', i18n.t(open ? 'nav.close' : 'nav.menu'));
-    hdr.classList.toggle('menu-open', open);
-    if (open) mobileMenu.hidden = false;
-    requestAnimationFrame(() => mobileMenu.classList.toggle('open', open));
-    if (!open) setTimeout(() => { if (!hdr.classList.contains('menu-open')) mobileMenu.hidden = true; }, 250);
-  }
-  burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
-  mobileMenu.addEventListener('click', e => { if (e.target.closest('a, button')) setMenu(false); });
-  addEventListener('keydown', e => { if (e.key === 'Escape' && hdr.classList.contains('menu-open')) setMenu(false); });
-  addEventListener('resize', () => { if (innerWidth > 820 && hdr.classList.contains('menu-open')) setMenu(false); });
 
   // Máquina de escribir (las palabras cambian con el idioma)
   const typeEl = document.getElementById('type');
@@ -55,21 +33,8 @@
     words = i18n.t('hero.words'); w = 0; i = words[0].length; del = false;
     typeEl.textContent = words[0];
     renderMarquee();
-    setMenu(false);
   });
   i18n.apply();
-
-  // Spotlight de tarjetas
-  const cards = document.getElementById('cards');
-  cards.addEventListener('pointermove', e => {
-    cards.querySelectorAll('.card').forEach(c => {
-      const r = c.getBoundingClientRect();
-      c.style.setProperty('--x', (e.clientX - r.left) + 'px');
-      c.style.setProperty('--y', (e.clientY - r.top) + 'px');
-      c.firstElementChild.style.setProperty('--x', (e.clientX - r.left) + 'px');
-      c.firstElementChild.style.setProperty('--y', (e.clientY - r.top) + 'px');
-    });
-  });
 
   // Video explicativo: botón propio; al reproducir se muestran los controles nativos
   const vid = document.getElementById('explainer');
@@ -85,26 +50,6 @@
     vid.addEventListener('ended', () => {
       vid.controls = false; vid.currentTime = 0; vid.load(); vFrame.classList.remove('playing');
     });
-  }
-
-  // Revelado + contadores
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add('in');
-    e.target.querySelectorAll('[data-count]').forEach(countUp);
-    io.unobserve(e.target);
-  }), {threshold:.15});
-  document.querySelectorAll('.rv').forEach(n => io.observe(n));
-
-  function countUp(n){
-    const to = +n.dataset.count;
-    if (reduce) { n.textContent = to; return; }
-    const t0 = performance.now(), dur = 1600;
-    (function f(t){
-      const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 4);
-      n.textContent = Math.round(to * e);
-      if (p < 1) requestAnimationFrame(f);
-    })(t0);
   }
 
   // Línea de pasos que se dibuja con el scroll

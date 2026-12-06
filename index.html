@@ -11,11 +11,12 @@
 <meta property="og:description" content="Automatizamos las tareas repetitivas de tu negocio para que tu equipo se dedique a lo que realmente importa." />
 <meta property="og:image" content="assets/logo.jpg" />
 <meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://velhtra.com/" />
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -45,7 +46,7 @@
   <div class="wrap nav">
     <a href="#top" class="logo"><svg><use href="#velhtra-v"/></svg>VELHTRA</a>
     <nav class="nav-links">
-      <a href="#servicios" data-i18n="nav.services">Servicios</a>
+      <a href="soluciones/" data-i18n="nav.solutions">Soluciones</a>
       <a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a>
       <a href="#resultados" data-i18n="nav.results">Resultados</a>
       <a href="#contacto" data-i18n="nav.contact">Contacto</a>
@@ -61,7 +62,7 @@
   </div>
   <div class="mobile-menu" id="mobileMenu" hidden>
     <nav>
-      <a href="#servicios" data-i18n="nav.services">Servicios</a>
+      <a href="soluciones/" data-i18n="nav.solutions">Soluciones</a>
       <a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a>
       <a href="#resultados" data-i18n="nav.results">Resultados</a>
       <a href="#contacto" data-i18n="nav.contact">Contacto</a>
@@ -75,12 +76,12 @@
   <section class="hero" id="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <a href="#servicios" class="pill rv" data-i18n="hero.pill"><b>Nuevo</b><span class="sep"></span>Agentes de IA para PyMEs ↗</a>
+        <a href="soluciones/" class="pill rv" data-i18n="hero.pill"><b>Nuevo</b><span class="sep"></span>Agentes de IA para PyMEs ↗</a>
         <h1 class="rv d1"><span class="type-line"><span class="type" id="type">Automatización</span><span class="caret" aria-hidden="true"></span></span>
           <span class="serif" data-i18n="hero.serif">para tu negocio</span></h1>
         <p class="lead rv d2" data-i18n="hero.lead">Automatizamos las tareas repetitivas de <strong>PyMEs de cualquier rubro</strong> — turnos, mensajes, facturas, seguimientos — para que tu equipo se dedique a lo que realmente importa.</p>
         <div class="cta-row rv d3">
-          <a href="#servicios" class="btn btn-primary"><span data-i18n="cta.start">Comenzar</span> <span class="arr">→</span></a>
+          <a href="#soluciones" class="btn btn-primary"><span data-i18n="cta.start">Comenzar</span> <span class="arr">→</span></a>
           <button type="button" class="btn btn-ghost" data-open-demo><span data-i18n="cta.demo">Agendá una demo</span> <span class="arr">→</span></button>
         </div>
         <div class="hero-meta rv d4">
@@ -135,50 +136,47 @@
     </div>
   </section>
 
-  <!-- SERVICIOS -->
-  <section class="block" id="servicios">
+  <!-- SOLUCIONES (detalle completo en /soluciones, generado desde content/soluciones.json) -->
+  <section class="block" id="soluciones">
     <div class="wrap">
-      <span class="eyebrow rv" data-i18n="services.eyebrow">Servicios</span>
-      <h2 class="rv d1" data-i18n="services.title">Todo lo repetitivo, <em>en piloto automático.</em></h2>
-      <p class="sec-lead rv d2" data-i18n="services.lead">Diseñamos, construimos y mantenemos automatizaciones a medida de cómo trabaja tu negocio.</p>
+      <span class="eyebrow rv" data-i18n="cat.eyebrow">Soluciones</span>
+      <h2 class="rv d1" data-i18n="cat.title">Elegí el problema. <em>Nosotros lo resolvemos.</em></h2>
+      <p class="sec-lead rv d2" data-i18n="home.sol.lead">Las tres soluciones que más cambian el día a día de una PyME. Y hay más, para cada rubro.</p>
 
-      <div class="cards" id="cards">
+      <div class="cards" id="cards" data-spotlight>
         <article class="card rv"><div class="card-in">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></div>
-          <h3 data-i18n="services.1.title">Agentes de WhatsApp con IA</h3>
-          <p data-i18n="services.1.text">Responden consultas, califican clientes y derivan a una persona cuando hace falta. Las 24 horas, con tu tono.</p>
-          <span class="tag" data-i18n="services.1.tag">Atención al cliente</span>
-        </div></article>
-        <article class="card rv d1"><div class="card-in">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></svg></div>
-          <h3 data-i18n="services.2.title">Agenda de turnos automática</h3>
-          <p data-i18n="services.2.text">Tus clientes reservan, reprograman y reciben recordatorios solos. Menos ausencias, cero idas y vueltas.</p>
-          <span class="tag" data-i18n="services.2.tag">Consultorios · Estudios</span>
-        </div></article>
-        <article class="card rv d2"><div class="card-in">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h4"/></svg></div>
-          <h3 data-i18n="services.3.title">Carga de facturas y documentos</h3>
-          <p data-i18n="services.3.text">La IA lee facturas, contratos y formularios, extrae los datos y los carga donde corresponde.</p>
-          <span class="tag" data-i18n="services.3.tag">Administración</span>
-        </div></article>
-        <article class="card rv"><div class="card-in">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14a6.5 6.5 0 0 1 3 6"/></svg></div>
-          <h3 data-i18n="services.4.title">CRM y seguimiento</h3>
-          <p data-i18n="services.4.text">Cada contacto queda registrado y recibe el seguimiento justo en el momento justo. Ninguna venta se enfría.</p>
-          <span class="tag" data-i18n="services.4.tag">Ventas</span>
+          <p class="problem" data-i18n="sol.turnos.problem">“Los pacientes se olvidan, avisan tarde o directamente no vienen.”</p>
+          <h3 data-i18n="sol.turnos.title">Menos turnos vacíos</h3>
+          <p data-i18n="sol.turnos.short">Confirmamos cada turno, dejamos reprogramar en el mismo chat y ofrecemos el lugar libre a la lista de espera.</p>
+          <span class="tag" data-i18n="sol.turnos.tag">Consultorios · Clínicas · Gimnasios</span>
+          <a href="soluciones/#turnos" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
         </div></article>
         <article class="card rv d1"><div class="card-in">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3.5v17h17.5"/><path d="m7 15 4-4.5 3 3L20 7"/></svg></div>
-          <h3 data-i18n="services.5.title">Reportes automáticos</h3>
-          <p data-i18n="services.5.text">Los números de tu negocio, armados y enviados a tu mail o WhatsApp cada semana. Sin planillas.</p>
-          <span class="tag" data-i18n="services.5.tag">Dirección</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 14.5h4"/></svg></div>
+          <p class="problem" data-i18n="sol.cobranzas.problem">“Me incomoda reclamar pagos y se me pasan los vencimientos.”</p>
+          <h3 data-i18n="sol.cobranzas.title">Cobrá sin perseguir a nadie</h3>
+          <p data-i18n="sol.cobranzas.short">Recordatorios amables con link de pago, antes y después del vencimiento. El pago se confirma y el comprobante sale solo.</p>
+          <span class="tag" data-i18n="sol.cobranzas.tag">Estudios · Inmobiliarias · Gimnasios · Escuelas</span>
+          <a href="soluciones/#cobranzas" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
         </div></article>
         <article class="card rv d2"><div class="card-in">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div>
-          <h3 data-i18n="services.6.title">Software a medida</h3>
-          <p data-i18n="services.6.text">Cuando no existe la herramienta que necesitás, la construimos: portales, paneles e integraciones.</p>
-          <span class="tag" data-i18n="services.6.tag">Desarrollo</span>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></div>
+          <p class="problem" data-i18n="sol.consultas.problem">“Nos escriben a la noche o el fin de semana y, cuando respondemos, ya eligieron a otro.”</p>
+          <h3 data-i18n="sol.consultas.title">Ninguna consulta sin respuesta</h3>
+          <p data-i18n="sol.consultas.short">Respondemos al instante, a cualquier hora, con la información de tu negocio. Y te pasamos la conversación cuando hace falta una persona.</p>
+          <span class="tag" data-i18n="sol.consultas.tag">Todos los rubros</span>
+          <a href="soluciones/#consultas" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
         </div></article>
+      </div>
+
+      <div class="sol-more rv">
+        <a href="soluciones/" class="btn btn-primary"><span data-i18n="home.sol.all">Ver todas las soluciones</span> <span class="arr">→</span></a>
+        <p data-i18n="home.sol.also">También hacemos carga de facturas, reportes, CRM y software a medida.</p>
+      </div>
+      <div class="sol-industries rv">
+        <span class="sol-label" data-i18n="home.sol.byIndustry">Soluciones por rubro</span>
+        <div class="rubros"><a href="soluciones/clinicas/" class="rubro" data-i18n="ind.clinicas.name">Clínicas y consultorios</a><a href="soluciones/estudios-contables/" class="rubro" data-i18n="ind.contables.name">Estudios contables</a><a href="soluciones/inmobiliarias/" class="rubro" data-i18n="ind.inmobiliarias.name">Inmobiliarias</a><a href="soluciones/gimnasios/" class="rubro" data-i18n="ind.gimnasios.name">Gimnasios</a></div>
       </div>
     </div>
   </section>
@@ -232,7 +230,7 @@
           <p class="sec-lead" data-i18n="final.lead">Agendá una charla de 15 minutos. Te contamos qué se puede automatizar en tu negocio, sin compromiso.</p>
           <div class="cta-row">
             <button type="button" class="btn btn-primary" data-open-demo><span data-i18n="cta.demo">Agendá una demo</span> <span class="arr">→</span></button>
-            <a href="#servicios" class="btn btn-ghost"><span data-i18n="cta.services">Ver servicios</span> <span class="arr">→</span></a>
+            <a href="soluciones/" class="btn btn-ghost"><span data-i18n="cta.solutions">Ver soluciones</span> <span class="arr">→</span></a>
           </div>
         </div>
         <div class="shape-slot" id="ctaSlot"></div>
@@ -248,7 +246,7 @@
         <a href="#top" class="logo"><svg><use href="#velhtra-v"/></svg>VELHTRA</a>
         <p class="about" data-i18n="footer.about">Automatizaciones y software a medida para PyMEs que quieren crecer sin sumar trabajo manual.</p>
       </div>
-      <div><h4 data-i18n="footer.services">Servicios</h4><a href="#servicios" data-i18n="footer.s1">WhatsApp con IA</a><a href="#servicios" data-i18n="footer.s2">Turnos</a><a href="#servicios" data-i18n="footer.s3">Documentos</a><a href="#servicios" data-i18n="footer.s4">Software a medida</a></div>
+      <div><h4 data-i18n="nav.solutions">Soluciones</h4><a href="soluciones/clinicas/" data-i18n="ind.clinicas.name">Clínicas y consultorios</a><a href="soluciones/estudios-contables/" data-i18n="ind.contables.name">Estudios contables</a><a href="soluciones/inmobiliarias/" data-i18n="ind.inmobiliarias.name">Inmobiliarias</a><a href="soluciones/gimnasios/" data-i18n="ind.gimnasios.name">Gimnasios</a><a href="soluciones/" data-i18n="footer.allSolutions">Todas las soluciones</a></div>
       <div><h4 data-i18n="footer.company">Empresa</h4><a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a><a href="#resultados" data-i18n="nav.results">Resultados</a><a href="#contacto" data-i18n="nav.contact">Contacto</a></div>
       <div><h4 data-i18n="footer.follow">Seguinos</h4><a href="#top">LinkedIn</a><a href="#top">Instagram</a><a href="#top">X</a></div>
     </div>
@@ -257,60 +255,12 @@
   </div>
 </footer>
 
-<!-- FORMULARIO DE DEMO -->
-<div class="modal" id="demoModal" hidden>
-  <div class="modal-backdrop" data-close-demo></div>
-  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
-    <button type="button" class="modal-x" data-close-demo data-i18n-attr="aria-label:form.close" aria-label="Cerrar">✕</button>
-
-    <div class="modal-body" id="demoFormView">
-      <span class="eyebrow" data-i18n="form.eyebrow">Agendá una demo</span>
-      <h2 id="demoTitle" data-i18n="form.title">Contanos qué <em>necesitás.</em></h2>
-      <p class="modal-lead" data-i18n="form.lead">Completá tus datos y te contactamos para coordinar una charla de 15 minutos.</p>
-
-      <form id="demoForm" novalidate>
-        <div class="field-row">
-          <label class="field">
-            <span class="field-label" data-i18n="form.email">Email</span>
-            <input type="email" name="email" autocomplete="email" required data-i18n-attr="placeholder:form.emailPh" placeholder="vos@tuempresa.com">
-            <span class="field-error" data-error-for="email"></span>
-          </label>
-          <label class="field">
-            <span class="field-label" data-i18n="form.phone">Teléfono</span>
-            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required data-i18n-attr="placeholder:form.phonePh" placeholder="+54 9 11 1234 5678">
-            <span class="field-error" data-error-for="phone"></span>
-          </label>
-        </div>
-        <label class="field">
-          <span class="field-label"><span data-i18n="form.company">Empresa</span> <small data-i18n="form.optional">opcional</small></span>
-          <input type="text" name="company" autocomplete="organization" data-i18n-attr="placeholder:form.companyPh" placeholder="Nombre de tu empresa">
-        </label>
-        <label class="field">
-          <span class="field-label" data-i18n="form.message">¿Qué te gustaría automatizar?</span>
-          <textarea name="message" rows="4" maxlength="600" required data-i18n-attr="placeholder:form.messagePh" placeholder="Ej: recibimos consultas por WhatsApp y agendamos turnos a mano…"></textarea>
-          <span class="field-foot"><span class="field-error" data-error-for="message"></span><span class="counter" id="msgCounter">0/600</span></span>
-        </label>
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-
-        <div class="form-error" id="formError" role="alert"></div>
-        <button type="submit" class="btn btn-primary btn-block btn-lg" id="demoSubmit"><span data-i18n="form.submit">Enviar solicitud</span> <span class="arr">→</span></button>
-        <p class="privacy" data-i18n="form.privacy">Usamos tus datos solo para responder tu consulta.</p>
-      </form>
-    </div>
-
-    <div class="modal-body success" id="demoSuccess" hidden>
-      <div class="check" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="m15 27 7 7 15-16"/></svg></div>
-      <h2 data-i18n="form.okTitle">¡Gracias! Recibimos tu solicitud.</h2>
-      <p class="modal-lead" data-i18n="form.okText">Te vamos a contactar a la brevedad para coordinar la demo.</p>
-      <p class="demo-note" id="demoNote" hidden data-i18n="form.demoNote">Modo demo: el formulario todavía no envía datos.</p>
-      <button type="button" class="btn btn-ghost" data-close-demo><span data-i18n="form.okClose">Volver al sitio</span></button>
-    </div>
-  </div>
-</div>
-
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/i18n.js?v=4"></script>
-<script src="js/form.js?v=3"></script>
-<script src="js/main.js?v=4"></script>
+<script src="js/i18n.js?v=5"></script>
+<script src="js/solutions-i18n.js?v=5"></script>
+<script src="js/modal.js?v=5"></script>
+<script src="js/form.js?v=5"></script>
+<script src="js/page.js?v=5"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>

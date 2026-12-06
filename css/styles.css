@@ -336,3 +336,113 @@ body.modal-open{overflow:hidden}
   .track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}
   h1 .caret,.scroll-hint::after{animation:none}
 }
+
+/* ===== Soluciones: home, catálogo y páginas por rubro ===== */
+.card .problem{margin-top:22px;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.3;color:#c9c3f5}
+.card .problem+h3{margin-top:12px}
+.card .more{margin-top:18px;display:flex;width:fit-content;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--cyan)}
+.card .more .arr{transition:transform .2s}
+.card .more:hover .arr{transform:translateX(3px)}
+.sol-label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+.sol-more{margin-top:40px;display:flex;align-items:center;flex-wrap:wrap;gap:16px 24px}
+.sol-more p{color:var(--muted);font-size:15px}
+.sol-industries{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.rubros{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px}
+.rubro{font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.02);transition:border-color .2s,color .2s,transform .2s}
+.rubro:hover{border-color:rgba(34,211,238,.6);color:#fff;transform:translateY(-1px)}
+
+/* Encabezado de páginas internas */
+.page-hero{padding:140px 0 40px}
+.page-hero h1{margin-top:18px;font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.032em;max-width:900px}
+.page-hero h1 em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--violet-soft);letter-spacing:-.01em}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:28px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:#fff}
+.crumbs i{font-style:normal;color:#363a55}
+.crumbs [aria-current]{color:var(--fg)}
+.nav-links a.on,.mobile-menu nav a.on{color:var(--fg)}
+@media (max-width:640px){.page-hero{padding:112px 0 24px}}
+
+/* Filtro por rubro */
+.filter{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:var(--muted);background:rgba(255,255,255,.02);transition:color .2s,border-color .2s,background .2s}
+.chips button:hover{color:#fff;border-color:rgba(255,255,255,.3)}
+.chips button.on{color:#fff;background:rgba(124,92,255,.22);border-color:rgba(124,92,255,.6);box-shadow:0 0 0 1px rgba(124,92,255,.25) inset}
+.ind-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--cyan)}
+.ind-link[hidden]{display:none}
+.ind-link:hover .arr{transform:translateX(3px)}
+.ind-link .arr{transition:transform .2s}
+
+/* Tarjeta de solución completa */
+.cards.cols-2{grid-template-columns:repeat(2,1fr);margin-top:40px}
+@media (max-width:760px){.cards.cols-2{grid-template-columns:1fr}}
+.card[hidden]{display:none}
+.sol .card-in{display:flex;flex-direction:column;padding:30px 30px 32px}
+.sol-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sol-head .tag{margin-top:0}
+.sol h3{font-size:22px}
+.sol .problem{margin-top:14px}
+.sol .problem+p{margin-top:12px}
+.sol h3+.problem{margin-top:10px}
+.sol .sol-label{margin-top:24px}
+.how{margin-top:12px;list-style:none;counter-reset:how;display:grid;gap:10px}
+.how li{counter-increment:how;position:relative;padding-left:34px;color:#c3c5d8;font-size:15px}
+.how li::before{content:counter(how,decimal-leading-zero);position:absolute;left:0;top:1px;font-family:var(--mono);font-size:11px;color:var(--violet-soft);border:1px solid rgba(124,92,255,.35);border-radius:6px;padding:1px 4px;line-height:1.5}
+.how{margin-bottom:22px}
+.measure{margin-top:auto;padding:14px 16px;border-radius:12px;background:rgba(34,211,238,.05);border:1px solid rgba(34,211,238,.16);margin-bottom:24px}
+.measure .sol-label{margin-top:0}
+.measure p{margin-top:6px;font-size:14px;color:#c3c5d8}
+.card-cta{align-self:flex-start}
+.sol-custom .card-in{background:radial-gradient(ellipse 80% 70% at 0% 0%,rgba(124,92,255,.18),transparent 65%),var(--card)}
+.sol-custom h3{margin-top:22px}
+.sol-custom .card-cta{margin-top:auto;padding-top:10px;padding-bottom:10px}
+.sol-custom h3+p{margin-bottom:28px}
+.sol:target .card-in{box-shadow:0 0 0 1px rgba(34,211,238,.55) inset}
+.sol{scroll-margin-top:90px}
+
+/* Dolores del rubro */
+.pains{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pain{padding:28px 26px;border-radius:18px;border:1px solid var(--line);background:rgba(10,11,24,.7)}
+.pain-n{font-family:var(--mono);font-size:12px;color:var(--cyan)}
+.pain h3{margin-top:14px;font-size:19px;font-weight:600;letter-spacing:-.015em}
+.pain p{margin-top:8px;color:var(--muted);font-size:15px}
+@media (max-width:860px){.pains{grid-template-columns:1fr}}
+
+/* Ejemplo de chat */
+.chat-sec{display:grid;grid-template-columns:1fr minmax(0,420px);gap:48px;align-items:center}
+.ticks{margin-top:28px;list-style:none;display:grid;gap:14px}
+.ticks li{position:relative;padding-left:30px;color:#c3c5d8;font-size:16px}
+.ticks li::before{content:"";position:absolute;left:2px;top:6px;width:14px;height:8px;border-left:2px solid var(--cyan);border-bottom:2px solid var(--cyan);transform:rotate(-45deg)}
+.chat{border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:#0b0d1c;box-shadow:0 40px 100px -40px rgba(124,92,255,.55)}
+.chat-top{display:flex;align-items:center;gap:12px;padding:14px 18px;background:rgba(124,92,255,.12);border-bottom:1px solid var(--line)}
+.chat-top b{display:block;font-size:14px;letter-spacing:.12em}
+.chat-top small{display:block;font-size:12px;color:var(--cyan)}
+.chat-av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid rgba(124,92,255,.5)}
+.chat-av svg{width:20px;height:20px;color:#fff}
+.chat-body{padding:20px 16px 22px;display:flex;flex-direction:column;gap:10px;background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:18px 18px}
+.msg{max-width:84%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.45}
+.msg.in{align-self:flex-start;background:#1a1d33;border-top-left-radius:4px;color:#e4e5f2}
+.msg.out{align-self:flex-end;background:linear-gradient(135deg,#6a4ff0,#5b3fe0);border-top-right-radius:4px;color:#fff}
+.chat-note{grid-column:2;margin-top:-28px;text-align:center}
+@media (max-width:860px){.chat-sec{grid-template-columns:1fr;gap:36px}.chat-note{grid-column:1}}
+
+/* Preguntas frecuentes */
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.faqs{display:grid;gap:12px}
+.faq{border:1px solid var(--line);border-radius:16px;background:rgba(10,11,24,.7);transition:border-color .2s}
+.faq[open]{border-color:rgba(124,92,255,.4)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;position:relative;font-weight:500;font-size:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:18px;color:var(--cyan);transition:transform .2s}
+.faq[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq p{padding:0 20px 20px;color:var(--muted);font-size:15px}
+@media (max-width:860px){.faq-wrap{grid-template-columns:1fr;gap:28px}}
+
+/* CTA final sin animación de partículas */
+.final.solo{grid-template-columns:1fr}
+
+/* Tarjetas de la home: etiqueta y link alineados abajo */
+#soluciones .card-in{display:flex;flex-direction:column}
+#soluciones .card-in>p:not(.problem){margin-bottom:22px}
+#soluciones .card .tag{margin-top:auto;align-self:flex-start}

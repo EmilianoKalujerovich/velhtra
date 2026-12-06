@@ -7,7 +7,6 @@
       'meta.title': 'Velhtra — Automatización para PyMEs',
       'meta.description': 'Velhtra automatiza las tareas repetitivas de PyMEs de cualquier rubro: agentes de WhatsApp con IA, turnos, facturas, CRM, reportes y software a medida.',
 
-      'nav.services': 'Servicios',
       'nav.process': 'Cómo trabajamos',
       'nav.results': 'Resultados',
       'nav.contact': 'Contacto',
@@ -15,7 +14,13 @@
       'nav.close': 'Cerrar menú',
       'cta.demo': 'Agendá una demo',
       'cta.start': 'Comenzar',
-      'cta.services': 'Ver servicios',
+      'cta.solutions': 'Ver soluciones',
+
+      'home.sol.lead': 'Las tres soluciones que más cambian el día a día de una PyME. Y hay más, para cada rubro.',
+      'home.sol.all': 'Ver todas las soluciones',
+      'home.sol.also': 'También hacemos carga de facturas, reportes, CRM y software a medida.',
+      'home.sol.byIndustry': 'Soluciones por rubro',
+      'footer.allSolutions': 'Todas las soluciones',
 
       'hero.pill': '<b>Nuevo</b><span class="sep"></span>Agentes de IA para PyMEs ↗',
       'hero.words': ['Automatización', 'Inteligencia', 'Eficiencia', 'Tiempo libre'],
@@ -43,27 +48,6 @@
       'video.play': 'Reproducir video',
       'video.note': '',
 
-      'services.eyebrow': 'Servicios',
-      'services.title': 'Todo lo repetitivo, <em>en piloto automático.</em>',
-      'services.lead': 'Diseñamos, construimos y mantenemos automatizaciones a medida de cómo trabaja tu negocio.',
-      'services.1.title': 'Agentes de WhatsApp con IA',
-      'services.1.text': 'Responden consultas, califican clientes y derivan a una persona cuando hace falta. Las 24 horas, con tu tono.',
-      'services.1.tag': 'Atención al cliente',
-      'services.2.title': 'Agenda de turnos automática',
-      'services.2.text': 'Tus clientes reservan, reprograman y reciben recordatorios solos. Menos ausencias, cero idas y vueltas.',
-      'services.2.tag': 'Consultorios · Estudios',
-      'services.3.title': 'Carga de facturas y documentos',
-      'services.3.text': 'La IA lee facturas, contratos y formularios, extrae los datos y los carga donde corresponde.',
-      'services.3.tag': 'Administración',
-      'services.4.title': 'CRM y seguimiento',
-      'services.4.text': 'Cada contacto queda registrado y recibe el seguimiento justo en el momento justo. Ninguna venta se enfría.',
-      'services.4.tag': 'Ventas',
-      'services.5.title': 'Reportes automáticos',
-      'services.5.text': 'Los números de tu negocio, armados y enviados a tu mail o WhatsApp cada semana. Sin planillas.',
-      'services.5.tag': 'Dirección',
-      'services.6.title': 'Software a medida',
-      'services.6.text': 'Cuando no existe la herramienta que necesitás, la construimos: portales, paneles e integraciones.',
-      'services.6.tag': 'Desarrollo',
 
       'process.eyebrow': 'Cómo trabajamos',
       'process.title': 'De la idea a funcionando, <em>en cuatro pasos.</em>',
@@ -96,8 +80,6 @@
       'final.lead': 'Agendá una charla de 15 minutos. Te contamos qué se puede automatizar en tu negocio, sin compromiso.',
 
       'footer.about': 'Automatizaciones y software a medida para PyMEs que quieren crecer sin sumar trabajo manual.',
-      'footer.services': 'Servicios',
-      'footer.s1': 'WhatsApp con IA', 'footer.s2': 'Turnos', 'footer.s3': 'Documentos', 'footer.s4': 'Software a medida',
       'footer.company': 'Empresa',
       'footer.follow': 'Seguinos',
       'footer.tagline': 'Automatización y software para PyMEs',
@@ -132,7 +114,6 @@
       'meta.title': 'Velhtra — Automation for small businesses',
       'meta.description': 'Velhtra automates the repetitive work of small businesses in any industry: AI WhatsApp agents, scheduling, invoices, CRM, reports and custom software.',
 
-      'nav.services': 'Services',
       'nav.process': 'How we work',
       'nav.results': 'Results',
       'nav.contact': 'Contact',
@@ -140,7 +121,13 @@
       'nav.close': 'Close menu',
       'cta.demo': 'Book a demo',
       'cta.start': 'Get started',
-      'cta.services': 'See services',
+      'cta.solutions': 'See solutions',
+
+      'home.sol.lead': 'The three solutions that change a small business’s day the most. And there are more, for every industry.',
+      'home.sol.all': 'See all solutions',
+      'home.sol.also': 'We also do invoice processing, reports, CRM and custom software.',
+      'home.sol.byIndustry': 'Solutions by industry',
+      'footer.allSolutions': 'All solutions',
 
       'hero.pill': '<b>New</b><span class="sep"></span>AI agents for small businesses ↗',
       'hero.words': ['Automation', 'Intelligence', 'Efficiency', 'Free time'],
@@ -168,27 +155,6 @@
       'video.play': 'Play video',
       'video.note': 'Video in Spanish.',
 
-      'services.eyebrow': 'Services',
-      'services.title': 'Everything repetitive, <em>on autopilot.</em>',
-      'services.lead': 'We design, build and maintain automations tailored to the way your business works.',
-      'services.1.title': 'AI WhatsApp agents',
-      'services.1.text': 'They answer questions, qualify leads and hand off to a person when needed. 24/7, in your voice.',
-      'services.1.tag': 'Customer service',
-      'services.2.title': 'Automatic scheduling',
-      'services.2.text': 'Your clients book, reschedule and get reminders on their own. Fewer no-shows, no back-and-forth.',
-      'services.2.tag': 'Practices · Firms',
-      'services.3.title': 'Invoice & document processing',
-      'services.3.text': 'AI reads invoices, contracts and forms, extracts the data and puts it where it belongs.',
-      'services.3.tag': 'Back office',
-      'services.4.title': 'CRM & follow-up',
-      'services.4.text': 'Every contact gets logged and followed up at the right moment. No deal goes cold.',
-      'services.4.tag': 'Sales',
-      'services.5.title': 'Automated reports',
-      'services.5.text': 'Your business numbers, compiled and sent to your email or WhatsApp every week. No spreadsheets.',
-      'services.5.tag': 'Management',
-      'services.6.title': 'Custom software',
-      'services.6.text': 'When the tool you need doesn’t exist, we build it: portals, dashboards and integrations.',
-      'services.6.tag': 'Development',
 
       'process.eyebrow': 'How we work',
       'process.title': 'From idea to live, <em>in four steps.</em>',
@@ -221,8 +187,6 @@
       'final.lead': 'Book a 15-minute call. We’ll tell you what can be automated in your business, no strings attached.',
 
       'footer.about': 'Automation and custom software for small businesses that want to grow without adding manual work.',
-      'footer.services': 'Services',
-      'footer.s1': 'AI on WhatsApp', 'footer.s2': 'Scheduling', 'footer.s3': 'Documents', 'footer.s4': 'Custom software',
       'footer.company': 'Company',
       'footer.follow': 'Follow us',
       'footer.tagline': 'Automation and software for small businesses',
@@ -267,9 +231,12 @@
 
   function apply(){
     document.documentElement.lang = lang;
-    document.title = t('meta.title');
+    // Cada página puede declarar sus propias claves de título y descripción en <html>
+    const root = document.documentElement.dataset;
+    const strip = s => String(s).replace(/<[^>]+>/g, '');
+    document.title = strip(t(root.i18nTitle || 'meta.title'));
     const desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute('content', t('meta.description'));
+    if (desc) desc.setAttribute('content', strip(t(root.i18nDesc || 'meta.description')));
     document.querySelectorAll('[data-i18n]').forEach(el => { el.innerHTML = t(el.dataset.i18n); });
     document.querySelectorAll('[data-i18n-attr]').forEach(el => {
       el.dataset.i18nAttr.split(';').forEach(pair => {
@@ -295,8 +262,13 @@
     if (b) setLang(b.dataset.lang);
   });
 
+  // Suma textos de otro archivo (ej: js/solutions-i18n.js, generado desde content/soluciones.json)
+  function extend(more){
+    Object.keys(more).forEach(l => { DICT[l] = Object.assign(DICT[l] || {}, more[l]); });
+  }
+
   window.velhtraI18n = {
-    t, setLang, apply,
+    t, setLang, apply, extend,
     get lang(){ return lang; },
     onChange(fn){ listeners.push(fn); }
   };
