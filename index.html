@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=5">
+<link rel="stylesheet" href="css/styles.css?v=6">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -49,6 +49,7 @@
       <a href="soluciones/" data-i18n="nav.solutions">Soluciones</a>
       <a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a>
       <a href="#resultados" data-i18n="nav.results">Resultados</a>
+      <a href="#academy" class="nav-academy"><span data-i18n="nav.academy">Academy</span> <small data-i18n="nav.soon">Pronto</small></a>
       <a href="#contacto" data-i18n="nav.contact">Contacto</a>
     </nav>
     <div class="nav-actions">
@@ -65,6 +66,7 @@
       <a href="soluciones/" data-i18n="nav.solutions">Soluciones</a>
       <a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a>
       <a href="#resultados" data-i18n="nav.results">Resultados</a>
+      <a href="#academy" class="nav-academy"><span data-i18n="nav.academy">Academy</span> <small data-i18n="nav.soon">Pronto</small></a>
       <a href="#contacto" data-i18n="nav.contact">Contacto</a>
     </nav>
     <button type="button" class="btn btn-primary btn-block" data-open-demo><span data-i18n="cta.demo">Agendá una demo</span> <span class="arr">→</span></button>
@@ -220,6 +222,28 @@
     </div>
   </section>
 
+  <!-- VELHTRA ACADEMY (próximamente) -->
+  <section class="block" id="academy" style="padding-top:40px">
+    <div class="wrap">
+      <div class="academy rv">
+        <div class="academy-copy">
+          <div class="academy-top"><span class="eyebrow" data-i18n="academy.eyebrow">Velhtra Academy</span><span class="soon" data-i18n="academy.badge">Próximamente</span></div>
+          <h2 data-i18n="academy.title">Aprendé a usar la IA <em>en tu negocio.</em></h2>
+          <p class="sec-lead" data-i18n="academy.lead">Estamos preparando cursos y talleres prácticos para que vos y tu equipo usen la inteligencia artificial en el trabajo de todos los días. Sin tecnicismos y con casos reales de PyMEs.</p>
+          <div class="cta-row">
+            <button type="button" class="btn btn-primary" data-open-demo data-demo-msg="academy.formMsg"><span data-i18n="academy.cta">Quiero enterarme del lanzamiento</span> <span class="arr">→</span></button>
+          </div>
+          <p class="note" data-i18n="academy.note">Te avisamos cuando abramos las inscripciones.</p>
+        </div>
+        <div class="academy-tracks">
+          <div class="track-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7.5l9 4.5 9-4.5Z"/><path d="M6.5 9.5v5c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3v-5"/></svg></div><div><h3 data-i18n="academy.1.title">IA para el día a día</h3><p data-i18n="academy.1.text">Redactar, resumir, analizar y responder más rápido, con herramientas que ya existen.</p></div></div>
+          <div class="track-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M4 12h16M4 17h7"/><circle cx="17" cy="7" r="2.5"/><circle cx="14" cy="17" r="2.5"/></svg></div><div><h3 data-i18n="academy.2.title">Automatizá sin programar</h3><p data-i18n="academy.2.text">Cómo pensar y armar tus primeras automatizaciones, paso a paso.</p></div></div>
+          <div class="track-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12.5h.01M15 12.5h.01M9.5 16h5"/></svg></div><div><h3 data-i18n="academy.3.title">Agentes de IA para tu negocio</h3><p data-i18n="academy.3.text">Qué pueden hacer, cuándo conviene usarlos y cómo implementarlos con criterio.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA FINAL -->
   <section id="contacto" style="padding:40px 0 0">
     <div class="wrap">
@@ -231,6 +255,7 @@
           <div class="cta-row">
             <button type="button" class="btn btn-primary" data-open-demo><span data-i18n="cta.demo">Agendá una demo</span> <span class="arr">→</span></button>
             <a href="soluciones/" class="btn btn-ghost"><span data-i18n="cta.solutions">Ver soluciones</span> <span class="arr">→</span></a>
+            <a href="https://www.linkedin.com/in/velhtra-ai-50679b44a/" class="btn btn-ghost btn-li" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg><span data-i18n="cta.linkedin">Seguinos en LinkedIn</span></a>
           </div>
         </div>
         <div class="shape-slot" id="ctaSlot"></div>
@@ -247,8 +272,8 @@
         <p class="about" data-i18n="footer.about">Automatizaciones y software a medida para PyMEs que quieren crecer sin sumar trabajo manual.</p>
       </div>
       <div><h4 data-i18n="nav.solutions">Soluciones</h4><a href="soluciones/clinicas/" data-i18n="ind.clinicas.name">Clínicas y consultorios</a><a href="soluciones/estudios-contables/" data-i18n="ind.contables.name">Estudios contables</a><a href="soluciones/inmobiliarias/" data-i18n="ind.inmobiliarias.name">Inmobiliarias</a><a href="soluciones/gimnasios/" data-i18n="ind.gimnasios.name">Gimnasios</a><a href="soluciones/" data-i18n="footer.allSolutions">Todas las soluciones</a></div>
-      <div><h4 data-i18n="footer.company">Empresa</h4><a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a><a href="#resultados" data-i18n="nav.results">Resultados</a><a href="#contacto" data-i18n="nav.contact">Contacto</a></div>
-      <div><h4 data-i18n="footer.follow">Seguinos</h4><a href="#top">LinkedIn</a><a href="#top">Instagram</a><a href="#top">X</a></div>
+      <div><h4 data-i18n="footer.company">Empresa</h4><a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a><a href="#resultados" data-i18n="nav.results">Resultados</a><a href="#academy">Velhtra Academy</a><a href="#contacto" data-i18n="nav.contact">Contacto</a></div>
+      <div><h4 data-i18n="footer.follow">Seguinos</h4><a href="https://www.linkedin.com/in/velhtra-ai-50679b44a/" target="_blank" rel="noopener">LinkedIn</a><a href="#top">Instagram</a><a href="#top">X</a></div>
     </div>
     <div class="bigword" aria-hidden="true">VELHTRA</div>
     <div class="legal"><span>© 2026 Velhtra</span><span data-i18n="footer.tagline">Automatización y software para PyMEs</span></div>
@@ -256,10 +281,10 @@
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/i18n.js?v=5"></script>
-<script src="js/solutions-i18n.js?v=5"></script>
+<script src="js/i18n.js?v=6"></script>
+<script src="js/solutions-i18n.js?v=6"></script>
 <script src="js/modal.js?v=5"></script>
-<script src="js/form.js?v=5"></script>
+<script src="js/form.js?v=6"></script>
 <script src="js/page.js?v=5"></script>
 <script src="js/main.js?v=5"></script>
 </body>

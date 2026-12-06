@@ -464,3 +464,26 @@ body.modal-open{overflow:hidden}
 .sol-more .also>span{color:var(--muted);font-size:15px}
 .more-cards .card-in{display:flex;flex-direction:column}
 .more-cards .card .more{margin-top:auto;padding-top:18px}
+
+/* Velhtra Academy (próximamente) */
+.nav-academy{display:inline-flex;align-items:center;gap:6px}
+.nav-academy small{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:1px 6px;line-height:1.4}
+.mobile-menu .nav-academy{display:flex}
+.academy{position:relative;border-radius:28px;overflow:hidden;padding:64px 56px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
+  border:1px solid rgba(34,211,238,.25);
+  background:
+    radial-gradient(ellipse 60% 80% at 100% 0%, rgba(34,211,238,.10), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 0% 100%, rgba(124,92,255,.14), transparent 60%),
+    rgba(8,9,22,.7)}
+.academy-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.soon{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#05060f;background:linear-gradient(90deg,var(--cyan),#a594ff);border-radius:999px;padding:4px 10px;font-weight:500}
+.academy h2{margin-top:20px;font-size:clamp(32px,4vw,50px)}
+.academy .note{margin-top:16px}
+.academy-tracks{display:grid;gap:12px}
+.track-item{display:flex;gap:16px;align-items:flex-start;padding:20px 22px;border-radius:16px;border:1px solid var(--line);background:rgba(5,6,15,.55)}
+.track-item .ico{flex:0 0 44px}
+.track-item h3{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.track-item p{margin-top:6px;color:var(--muted);font-size:14px}
+@media (max-width:900px){.academy{grid-template-columns:1fr;padding:44px 24px;gap:32px}}
+.btn-li svg{width:15px;height:15px}
+#academy{scroll-margin-top:30px}

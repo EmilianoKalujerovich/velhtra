@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://velhtra.com/'
-ASSET_V = '5'
+ASSET_V = '6'
 
 ICONS = {
     'chat': '<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/>',
@@ -148,6 +148,7 @@ def header(p, R):
         f'<a href="{R}soluciones/" class="on" aria-current="page" data-i18n="nav.solutions">{p.es["nav.solutions"]}</a>\n'
         f'      <a href="{R}#proceso" data-i18n="nav.process">{p.es["nav.process"]}</a>\n'
         f'      <a href="{R}#resultados" data-i18n="nav.results">{p.es["nav.results"]}</a>\n'
+        f'      <a href="{R}#academy" class="nav-academy"><span data-i18n="nav.academy">{p.es["nav.academy"]}</span> <small data-i18n="nav.soon">{p.es["nav.soon"]}</small></a>\n'
         f'      <a href="#contacto" data-i18n="nav.contact">{p.es["nav.contact"]}</a>'
     )
     return f'''
@@ -208,8 +209,8 @@ def footer(p, R, industries):
         <p class="about" data-i18n="footer.about">{p.es["footer.about"]}</p>
       </div>
       <div><h4 data-i18n="nav.solutions">{p.es["nav.solutions"]}</h4>{inds}<a href="{R}soluciones/" data-i18n="footer.allSolutions">{p.es["footer.allSolutions"]}</a></div>
-      <div><h4 data-i18n="footer.company">{p.es["footer.company"]}</h4><a href="{R}#proceso" data-i18n="nav.process">{p.es["nav.process"]}</a><a href="{R}#resultados" data-i18n="nav.results">{p.es["nav.results"]}</a><a href="#contacto" data-i18n="nav.contact">{p.es["nav.contact"]}</a></div>
-      <div><h4 data-i18n="footer.follow">{p.es["footer.follow"]}</h4><a href="{R}">LinkedIn</a><a href="{R}">Instagram</a><a href="{R}">X</a></div>
+      <div><h4 data-i18n="footer.company">{p.es["footer.company"]}</h4><a href="{R}#proceso" data-i18n="nav.process">{p.es["nav.process"]}</a><a href="{R}#resultados" data-i18n="nav.results">{p.es["nav.results"]}</a><a href="{R}#academy">Velhtra Academy</a><a href="#contacto" data-i18n="nav.contact">{p.es["nav.contact"]}</a></div>
+      <div><h4 data-i18n="footer.follow">{p.es["footer.follow"]}</h4><a href="https://www.linkedin.com/in/velhtra-ai-50679b44a/" target="_blank" rel="noopener">LinkedIn</a><a href="{R}">Instagram</a><a href="{R}">X</a></div>
     </div>
     <div class="bigword" aria-hidden="true">VELHTRA</div>
     <div class="legal"><span>© 2026 Velhtra</span><span data-i18n="footer.tagline">{p.es["footer.tagline"]}</span></div>

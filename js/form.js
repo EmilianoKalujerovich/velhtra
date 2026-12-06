@@ -21,11 +21,13 @@ const FORM_ENDPOINT = FORMSPREE_ID ? `https://formspree.io/f/${FORMSPREE_ID}` : 
   // Si se abre desde una solución (data-demo-sol), el mensaje arranca diciendo cuál le interesa
   function prefill(trigger){
     const sol = trigger && trigger.dataset.demoSol;
+    const key = trigger && trigger.dataset.demoMsg; // mensaje fijo por clave, ej: data-demo-msg="academy.formMsg"
     const msg = form.elements.message;
     // Solo se pisa un mensaje vacío o uno que pusimos nosotros, nunca lo que escribió la persona
-    if (!sol || (msg.value.trim() && msg.value !== lastPrefill)) return;
-    const title = i18n.t(`sol.${sol}.title`).replace(/<[^>]+>/g, '');
-    msg.value = lastPrefill = i18n.t('form.interest').replace('{x}', title);
+    if ((!sol && !key) || (msg.value.trim() && msg.value !== lastPrefill)) return;
+    const text = key ? i18n.t(key)
+      : i18n.t('form.interest').replace('{x}', i18n.t(`sol.${sol}.title`).replace(/<[^>]+>/g, ''));
+    msg.value = lastPrefill = text;
     updateCounter();
   }
   let lastPrefill = '';
