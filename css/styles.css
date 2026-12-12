@@ -487,3 +487,37 @@ body.modal-open{overflow:hidden}
 @media (max-width:900px){.academy{grid-template-columns:1fr;padding:44px 24px;gap:32px}}
 .btn-li svg{width:15px;height:15px}
 #academy{scroll-margin-top:30px}
+
+/* Videos de soluciones: miniatura con play que abre el video en un visor (js/page.js) */
+.sol-video{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:#05060f;cursor:pointer;padding:0;border:0;text-align:left}
+.sol-video img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.sol-video:hover img{transform:scale(1.03)}
+.sol-video .video-play-pill{position:absolute;left:14px;bottom:14px}
+.sol-video:hover .video-play-pill{border-color:rgba(165,148,255,.55);transform:translateY(-2px)}
+.sol-video:hover .video-play-btn{background:#8b6dff}
+.sol-video::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,6,15,.55),transparent 45%);pointer-events:none}
+.sol-video .video-play-pill{z-index:1}
+.card-in>.sol-video{margin:-30px -28px 24px;width:calc(100% + 56px);border-bottom:1px solid var(--line)}
+.cards:not(.cols-2) .sol-video .video-play-pill{gap:10px;padding:5px 14px 5px 5px}
+.cards:not(.cols-2) .sol-video .video-play-btn{width:38px;height:38px}
+.cards:not(.cols-2) .sol-video .video-play-btn svg{width:16px;height:16px}
+.cards:not(.cols-2) .sol-video .video-play-btn::before{inset:-5px}
+.cards:not(.cols-2) .sol-video .video-play-label{font-size:13px}
+.vbox{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:rgba(3,4,10,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .25s}
+.vbox.open{opacity:1}
+.vbox-in{position:relative;width:min(1100px,100%)}
+.vbox video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#05060f;border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 120px -40px rgba(124,92,255,.6)}
+.vbox-x{position:absolute;top:-48px;right:0;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#f4f4f8;background:rgba(10,11,24,.8);border:1px solid rgba(255,255,255,.15);font-size:22px;line-height:1;cursor:pointer}
+.vbox-x:hover{border-color:rgba(165,148,255,.6)}
+.vbox-note{margin-top:12px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+.vbox-note:empty{display:none}
+.sol-feat{grid-column:1/-1;min-width:0}
+.sol-feat .card-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.sol-body{display:flex;flex-direction:column;height:100%}
+.sol-feat .sol-video{border-radius:16px;border:1px solid rgba(255,255,255,.1);box-shadow:0 30px 80px -40px rgba(124,92,255,.6)}
+.cards.cols-2>.sol-solo{grid-column:1/-1}
+.sol-solo .card-in>*{max-width:720px}
+@media (max-width:820px){
+  .sol-feat .card-in{grid-template-columns:minmax(0,1fr);gap:24px}
+  .sol-feat .sol-video{order:-1}
+}

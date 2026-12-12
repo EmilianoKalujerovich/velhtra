@@ -58,6 +58,58 @@
   document.querySelectorAll('.rv').forEach(n => io.observe(n));
   const reveal = el => { el.classList.add('in'); io.unobserve(el); };
 
+  // Videos de soluciones: la miniatura abre el video en un visor (Esc o clic afuera para cerrar)
+  let vbox = null;
+  function closeVideo(){
+    if (!vbox || vbox.hidden) return;
+    const v = vbox.querySelector('video');
+    v.pause(); v.removeAttribute('src'); v.load();
+    vbox.classList.remove('open');
+    setTimeout(() => { vbox.hidden = true; }, 250);
+    if (vbox._from) vbox._from.focus();
+  }
+  function openVideo(btn){
+    if (!vbox) {
+      vbox = document.createElement('div');
+      vbox.className = 'vbox'; vbox.hidden = true;
+      vbox.setAttribute('role', 'dialog'); vbox.setAttribute('aria-modal', 'true');
+      vbox.innerHTML = '<div class="vbox-in"><button type="button" class="vbox-x" data-i18n-attr="aria-label:solvideo.close">×</button>'
+        + '<video controls playsinline preload="auto"></video><p class="vbox-note" data-i18n="video.note"></p></div>';
+      document.body.appendChild(vbox);
+      vbox.addEventListener('click', e => { if (e.target === vbox || e.target.closest('.vbox-x')) closeVideo(); });
+    }
+    vbox.querySelector('.vbox-x').setAttribute('aria-label', i18n.t('solvideo.close'));
+    vbox.querySelector('.vbox-note').innerHTML = i18n.t('video.note'); // en inglés avisa que el video es en español
+    const v = vbox.querySelector('video');
+    v.poster = btn.querySelector('img').src;
+    v.src = btn.dataset.solVideo;
+    vbox._from = btn;
+    vbox.hidden = false;
+    requestAnimationFrame(() => vbox.classList.add('open'));
+    vbox.querySelector('.vbox-x').focus();
+    v.play().catch(() => {});
+  }
+  document.querySelectorAll('[data-sol-video]').forEach(b => b.addEventListener('click', () => openVideo(b)));
+  addEventListener('keydown', e => { if (e.key === 'Escape') closeVideo(); });
+
+  // Las tarjetas con video ocupan toda la fila; una tarjeta común que queda sola en su fila también
+  function layoutSolo(){
+    document.querySelectorAll('.cards.cols-2').forEach(g => {
+      let col = 0, prev = null;
+      g.querySelectorAll(':scope > .card').forEach(c => {
+        c.classList.remove('sol-solo');
+        if (c.hidden) return;
+        if (c.classList.contains('sol-feat')) {
+          if (col === 1 && prev) prev.classList.add('sol-solo');
+          col = 0; prev = null; return;
+        }
+        col = 1 - col; prev = c;
+      });
+      if (col === 1 && prev && g.querySelector(':scope > .sol-feat')) prev.classList.add('sol-solo');
+    });
+  }
+  layoutSolo();
+
   // Filtros del catálogo: rubro y tipo se combinan (?rubro=clinicas&tipo=crm también funciona como link directo)
   const grid = document.getElementById('solGrid');
   if (grid) {
@@ -86,6 +138,7 @@
         group.hidden = !visible;
         if (visible) group.querySelectorAll('.rv').forEach(reveal);
       });
+      layoutSolo();
       if (push) {
         const url = new URL(location.href);
         Object.keys(state).forEach(k => {

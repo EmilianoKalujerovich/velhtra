@@ -62,6 +62,9 @@
       'video.cta': 'Ver video',
       'video.play': 'Reproducir video',
       'video.note': '',
+      'solvideo.cta': 'Mirá cómo funciona',
+      'solvideo.play': 'Ver el video de esta solución',
+      'solvideo.close': 'Cerrar video',
 
 
       'process.eyebrow': 'Cómo trabajamos',
@@ -184,6 +187,9 @@
       'video.cta': 'Watch video',
       'video.play': 'Play video',
       'video.note': 'Video in Spanish.',
+      'solvideo.cta': 'See how it works',
+      'solvideo.play': 'Watch this solution’s video',
+      'solvideo.close': 'Close video',
 
 
       'process.eyebrow': 'How we work',

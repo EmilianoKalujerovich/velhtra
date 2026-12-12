@@ -16,7 +16,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://velhtra.com/'
-ASSET_V = '6'
+ASSET_V = '7'
+# Soluciones con video (fuente: velhtra-video-presentation, Sol*.tsx). Duración que muestra el botón.
+VIDEOS = {'consultas': '0:26', 'turnos': '0:24', 'cobranzas': '0:24'}
 
 ICONS = {
     'chat': '<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/>',
@@ -227,12 +229,21 @@ def footer(p, R, industries):
 '''
 
 
-def sol_card(p, s, data_ind='', delay=''):
+def sol_video(R, sid):
+    return (f'<button type="button" class="sol-video" data-sol-video="{R}assets/video/sol/{sid}.mp4" data-i18n-attr="aria-label:solvideo.play" aria-label="Ver el video">'
+            f'<img src="{R}assets/video/sol/{sid}.jpg" alt="" loading="lazy" width="960" height="540">'
+            f'<span class="video-play-pill"><span class="video-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>'
+            f'<span class="video-play-label"><span data-i18n="solvideo.cta">Mirá cómo funciona</span> <span class="video-dur">{VIDEOS[sid]}</span></span></span></button>')
+
+
+def sol_card(p, s, data_ind='', delay='', R=''):
     sid = s['id']
+    feat = R and sid in VIDEOS
     k = lambda f: f'sol.{sid}.{f}'
     di = f' data-ind="{data_ind}"' if data_ind is not None else ''
     di += f' data-cat="{s["cat"]}"'
-    return f'''        <article class="card sol rv{delay}" id="{sid}"{di}><div class="card-in">
+    body_open, body_close = ('<div class="sol-body">', f'</div>{sol_video(R, sid)}') if feat else ('', '')
+    return f'''        <article class="card sol{' sol-feat' if feat else ''} rv{delay}" id="{sid}"{di}><div class="card-in">{body_open}
           <div class="sol-head"><div class="ico">{svg(s["icon"])}</div>{p.t(k("tag"), cls="tag")}</div>
           {p.t(k("title"), "h3")}
           {p.t(k("problem"), "p", "problem")}
@@ -240,7 +251,7 @@ def sol_card(p, s, data_ind='', delay=''):
           {p.t("card.how", "div", "sol-label")}
           <ol class="how">{p.t(k("s1"), "li")}{p.t(k("s2"), "li")}{p.t(k("s3"), "li")}</ol>
           <div class="measure">{p.t("card.measure", "span", "sol-label")}{p.t(k("measure"), "p")}</div>
-          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="{sid}"><span data-i18n="card.cta">{p.es["card.cta"]}</span> <span class="arr">→</span></button>
+          <button type="button" class="btn btn-ghost card-cta" data-open-demo data-demo-sol="{sid}"><span data-i18n="card.cta">{p.es["card.cta"]}</span> <span class="arr">→</span></button>{body_close}
         </div></article>
 '''
 
@@ -298,7 +309,7 @@ def catalog(p, data):
     for c in data['categories']:
         sols = [x for x in data['solutions'] if x['cat'] == c]
         cards = ''.join(
-            sol_card(p, x, '*' if x.get('all') else ' '.join(tags.get(x['id'], [])), f' d{n % 2}' if n % 2 else '')
+            sol_card(p, x, '*' if x.get('all') else ' '.join(tags.get(x['id'], [])), f' d{n % 2}' if n % 2 else '', R)
             for n, x in enumerate(sols))
         groups += f'''
       <div class="sol-group" data-group="{c}" id="tipo-{c}">
@@ -355,7 +366,7 @@ def industry(p, data, ind):
     pains = ''.join(
         f'<div class="pain rv d{n}"><span class="pain-n">0{n}</span>{p.t(k(f"p{n}t"), "h3")}{p.t(k(f"p{n}"), "p")}</div>'
         for n in (1, 2, 3))
-    cards = ''.join(sol_card(p, by_id[sid], None, f' d{n % 2}' if n % 2 else '') for n, sid in enumerate(ind['solutions']))
+    cards = ''.join(sol_card(p, by_id[sid], None, f' d{n % 2}' if n % 2 else '', R) for n, sid in enumerate(ind['solutions']))
     extra = [x for x in data['solutions'] if iid in x.get('industries', []) and x['id'] not in ind['solutions']]
     more_cards = ''.join(
         f'''        <article class="card rv{f' d{n % 3}' if n % 3 else ''}"><div class="card-in">
