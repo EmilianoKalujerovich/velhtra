@@ -20,6 +20,7 @@ js/form.js                    Formulario: validación, envío y precarga de la s
 js/page.js                    Común a todas las páginas: header, menú mobile, spotlight, revelado y filtro
 js/main.js                    Solo la home: máquina de escribir, marquee, video, pasos y partículas 3D
 assets/                       Logo (SVG y JPG original) y favicon
+assets/tech.svg               Logos de la sección "Tecnologías" de la home (de Simple Icons)
 assets/video/                 Video explicativo (MP4 optimizado para web) y su portada
 ```
 

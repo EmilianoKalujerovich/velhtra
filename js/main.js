@@ -36,6 +36,13 @@
   });
   i18n.apply();
 
+  // Tecnologías: cada fila se duplica para que el loop no tenga cortes
+  if (!reduce) document.querySelectorAll('.tech-track').forEach(t => {
+    const copy = t.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    t.after(copy);
+  });
+
   // Video explicativo: botón propio; al reproducir se muestran los controles nativos
   const vid = document.getElementById('explainer');
   const vPlay = document.getElementById('videoPlay');

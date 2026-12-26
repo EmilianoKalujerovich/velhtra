@@ -67,6 +67,11 @@
       'solvideo.close': 'Cerrar video',
 
 
+      'tech.eyebrow': 'Tecnologías',
+      'tech.title': 'Nos conectamos <em>con lo que ya usás.</em>',
+      'tech.lead': 'Trabajamos con las plataformas y herramientas líderes de la industria, y sumamos la que tu negocio necesite.',
+      'tech.note': 'Las marcas y logos pertenecen a sus respectivos dueños.',
+
       'process.eyebrow': 'Cómo trabajamos',
       'process.title': 'De la idea a funcionando, <em>en cuatro pasos.</em>',
       'process.1.title': 'Diagnóstico',
@@ -191,6 +196,11 @@
       'solvideo.play': 'Watch this solution’s video',
       'solvideo.close': 'Close video',
 
+
+      'tech.eyebrow': 'Technologies',
+      'tech.title': 'We connect <em>with what you already use.</em>',
+      'tech.lead': 'We work with the industry’s leading platforms and tools, and add whichever one your business needs.',
+      'tech.note': 'Trademarks and logos belong to their respective owners.',
 
       'process.eyebrow': 'How we work',
       'process.title': 'From idea to live, <em>in four steps.</em>',
