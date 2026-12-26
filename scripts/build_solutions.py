@@ -16,11 +16,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://velhtra.com/'
-ASSET_V = '7'
+ASSET_V = '8'
 # Soluciones con video (fuente: velhtra-video-presentation, Sol*.tsx). Duración que muestra el botón.
 VIDEOS = {'consultas': '0:26', 'turnos': '0:24', 'cobranzas': '0:24'}
 
 ICONS = {
+    'brain': '<path d="M12 5.5a3 3 0 0 0-5.8-1A3.2 3.2 0 0 0 4 9.6a3.6 3.6 0 0 0 .6 6A3.4 3.4 0 0 0 8 20.5a3.2 3.2 0 0 0 4-3Z"/><path d="M12 5.5a3 3 0 0 1 5.8-1A3.2 3.2 0 0 1 20 9.6a3.6 3.6 0 0 1-.6 6 3.4 3.4 0 0 1-3.4 4.9 3.2 3.2 0 0 1-4-3Z"/>',
     'chat': '<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/>',
     'calendar': '<rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/>',
     'card': '<rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 14.5h4"/>',
@@ -256,6 +257,30 @@ def sol_card(p, s, data_ind='', delay='', R=''):
 '''
 
 
+def star_chat(p, sid):
+    k = lambda f: f'sol.{sid}.{f}'
+    return (f'<div class="star-chat">{p.t(k("q1"), "div", "star-q")}'
+            f'<div class="star-a">{p.t(k("a1"))}{p.t(k("src"), "small")}</div>'
+            f'{p.t(k("q2"), "div", "star-q")}{p.t(k("note"), "p", "star-note")}</div>')
+
+
+def star_card(p, s):
+    """Solución estrella: ocupa toda la fila, arriba del catálogo, con una conversación de ejemplo."""
+    sid = s['id']
+    k = lambda f: f'sol.{sid}.{f}'
+    return f'''        <article class="card sol sol-feat sol-star rv" id="{sid}" data-ind="*" data-cat="{s["cat"]}"><div class="card-in"><div class="sol-body">
+          <div class="sol-head"><div class="ico">{svg(s["icon"])}</div>{p.t(k("badge"), cls="star-badge")}</div>
+          {p.t(k("title"), "h3")}
+          {p.t(k("problem"), "p", "problem")}
+          {p.t(k("text"), "p")}
+          {p.t("card.how", "div", "sol-label")}
+          <ol class="how">{p.t(k("s1"), "li")}{p.t(k("s2"), "li")}{p.t(k("s3"), "li")}</ol>
+          <div class="measure">{p.t("card.measure", "span", "sol-label")}{p.t(k("measure"), "p")}</div>
+          <button type="button" class="btn btn-primary card-cta" data-open-demo data-demo-sol="{sid}"><span data-i18n="card.cta">{p.es["card.cta"]}</span> <span class="arr">→</span></button></div>{star_chat(p, sid)}
+        </div></article>
+'''
+
+
 def custom_card(p, delay=''):
     return f'''        <article class="card sol sol-custom rv{delay}" data-ind="*"><div class="card-in">
           <div class="sol-head"><div class="ico">{svg("code")}</div></div>
@@ -305,9 +330,14 @@ def catalog(p, data):
         chip('rubro', ind['id'], f'ind.{ind["id"]}.name', ind['slug'] + '/') for ind in data['industries']]
     tipo_chips = [chip('tipo', 'all', 'cat.allTypes')] + [chip('tipo', c, f'type.{c}') for c in data['categories']]
 
-    groups = ''
+    groups = ''.join(f'''
+      <div class="sol-group" data-group="{x["cat"]}">
+        <div class="cards cols-2" data-spotlight>
+{star_card(p, x)}        </div>
+      </div>
+''' for x in data['solutions'] if x.get('star'))
     for c in data['categories']:
-        sols = [x for x in data['solutions'] if x['cat'] == c]
+        sols = [x for x in data['solutions'] if x['cat'] == c and not x.get('star')]
         cards = ''.join(
             sol_card(p, x, '*' if x.get('all') else ' '.join(tags.get(x['id'], [])), f' d{n % 2}' if n % 2 else '', R)
             for n, x in enumerate(sols))

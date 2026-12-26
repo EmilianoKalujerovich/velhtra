@@ -7,7 +7,7 @@ Sitio estático, sin build: HTML, CSS y JavaScript plano. Three.js (r128) y las 
 ## Estructura
 
 ```
-index.html                    Página principal (las 3 soluciones destacadas + links a /soluciones)
+index.html                    Página principal (la solución estrella, las 3 destacadas + links a /soluciones)
 soluciones/index.html         Catálogo con filtro por rubro (GENERADO)
 soluciones/<rubro>/index.html Una página por rubro: clínicas, estudios contables, inmobiliarias, gimnasios (GENERADO)
 content/soluciones.json       Fuente única de los textos del catálogo y los rubros, en ES y EN
@@ -35,7 +35,8 @@ El deploy sigue sin build: los archivos generados se suben tal cual. Para sumar 
 
 Cada solución tiene una categoría (`cat`: atencion, crm, documentos, reportes o medida), que define en qué grupo del catálogo aparece y su filtro por tipo.
 Para el filtro por rubro cuenta el paquete de cada rubro (`industries[].solutions`, que se muestra completo en su página) más los rubros extra que declare la solución en `industries`; esos extra aparecen en la sección "Más soluciones para tu rubro". `"all": true` la muestra en todos los rubros.
-Las 3 tarjetas de la home están escritas a mano en `index.html`, pero toman el texto de las mismas claves (`sol.<id>.*`).
+`"star": true` la muestra como solución estrella, a todo el ancho y arriba del catálogo.
+Las tarjetas de la home (la estrella y las 3 destacadas) están escritas a mano en `index.html`, pero toman el texto de las mismas claves (`sol.<id>.*`).
 
 ## Verlo localmente
 
@@ -57,7 +58,7 @@ Los textos generales están en `js/i18n.js`, y los de soluciones y rubros en `co
 
 ## Pendiente
 
-- Reemplazar las métricas y el testimonio de ejemplo por datos reales.
+- Reemplazar las métricas de ejemplo por datos reales y sumar testimonios reales, aprobados por cada cliente.
 - Sumar precios "desde" a cada solución cuando estén definidos.
 - Número de WhatsApp de demo para el botón "Probalo en WhatsApp".
 - Links reales de redes sociales en el footer.

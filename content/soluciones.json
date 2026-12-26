@@ -118,6 +118,53 @@
   },
   "solutions": [
     {
+      "id": "cerebro",
+      "icon": "brain",
+      "cat": "medida",
+      "star": true,
+      "all": true,
+      "industries": [
+        "clinicas",
+        "contables",
+        "inmobiliarias",
+        "gimnasios"
+      ],
+      "es": {
+        "title": "El segundo cerebro de tu empresa",
+        "problem": "“La información está, pero nadie sabe dónde. Y siempre hay que preguntarle a la misma persona.”",
+        "short": "Un asistente con IA que conoce la información de tu empresa. Le preguntás lo que necesitás y te responde al instante.",
+        "text": "Reunimos documentos, planillas y sistemas en un asistente con IA propio de tu empresa. Tu equipo pregunta con sus palabras y recibe la respuesta, con la fuente para verificarla.",
+        "s1": "Conectamos tus fuentes: documentos, planillas, mails y sistemas.",
+        "s2": "Definimos con vos qué información puede ver cada persona.",
+        "s3": "Tu equipo pregunta y el asistente responde citando de dónde sale el dato.",
+        "measure": "Tiempo para encontrar información y consultas internas resueltas.",
+        "tag": "Todos los rubros",
+        "badge": "Solución estrella",
+        "q1": "¿Qué condiciones de pago acordamos con el proveedor de insumos?",
+        "a1": "Pago a 30 días, con 5% de descuento si se abona antes del día 10.",
+        "src": "Fuente: Acuerdo comercial.pdf, pág. 2",
+        "q2": "¿Y cuánto le compramos este año?",
+        "note": "Ejemplo ilustrativo."
+      },
+      "en": {
+        "title": "Your company’s second brain",
+        "problem": "“The information exists, but nobody knows where. And we always have to ask the same person.”",
+        "short": "An AI assistant that knows your company’s information. Ask it what you need and get an answer instantly.",
+        "text": "We bring documents, spreadsheets and systems together in an AI assistant of your own. Your team asks in their own words and gets the answer, with the source to verify it.",
+        "s1": "We connect your sources: documents, spreadsheets, email and systems.",
+        "s2": "We define with you what information each person can see.",
+        "s3": "Your team asks and the assistant answers, citing where the data comes from.",
+        "measure": "Time to find information and internal questions resolved.",
+        "tag": "Every industry",
+        "badge": "Star solution",
+        "q1": "What payment terms did we agree with our supplies vendor?",
+        "a1": "Payment within 30 days, with a 5% discount if paid before the 10th.",
+        "src": "Source: Commercial agreement.pdf, p. 2",
+        "q2": "And how much have we bought from them this year?",
+        "note": "Illustrative example."
+      }
+    },
+    {
       "id": "consultas",
       "icon": "chat",
       "all": true,

@@ -32,7 +32,7 @@
       'cta.start': 'Comenzar',
       'cta.solutions': 'Ver soluciones',
 
-      'home.sol.lead': 'Las tres soluciones que más cambian el día a día de una PyME. Y hay más, para cada rubro.',
+      'home.sol.lead': 'Nuestra solución estrella y las tres que más cambian el día a día de una PyME. Y hay más, para cada rubro.',
       'home.sol.all': 'Ver todas las soluciones',
       'home.sol.byIndustry': 'Soluciones por rubro',
       'footer.allSolutions': 'Todas las soluciones',
@@ -90,8 +90,8 @@
       'results.4': 'Atención activa, incluso fuera del horario laboral.',
       'results.note': '* Resultados de ejemplo, ilustrativos de lo que buscamos lograr con cada cliente.',
 
-      'quote.text': '“Antes pasábamos las mañanas confirmando turnos por teléfono. <span>Ahora el sistema lo hace solo y nosotros atendemos pacientes.</span>”',
-      'quote.cite': 'Testimonio de ejemplo · Consultorio de psicología',
+      'quote.text': 'Las confirmaciones de turnos se hacen solas. <span>Vos te dedicás a atender pacientes.</span>',
+      'quote.cite': 'Para consultorios de psicología',
 
       'final.eyebrow': 'Empecemos',
       'final.title': '¿Qué tarea te gustaría <em>no hacer nunca más?</em>',
@@ -157,7 +157,7 @@
       'cta.start': 'Get started',
       'cta.solutions': 'See solutions',
 
-      'home.sol.lead': 'The three solutions that change a small business’s day the most. And there are more, for every industry.',
+      'home.sol.lead': 'Our star solution and the three that change a small business’s day the most. And there are more, for every industry.',
       'home.sol.all': 'See all solutions',
       'home.sol.byIndustry': 'Solutions by industry',
       'footer.allSolutions': 'All solutions',
@@ -215,8 +215,8 @@
       'results.4': 'Always-on service, even after hours.',
       'results.note': '* Example results, illustrating what we aim to achieve with each client.',
 
-      'quote.text': '“We used to spend our mornings confirming appointments by phone. <span>Now the system does it on its own and we focus on our patients.</span>”',
-      'quote.cite': 'Example testimonial · Psychology practice',
+      'quote.text': 'Appointments get confirmed on their own. <span>You focus on your patients.</span>',
+      'quote.cite': 'For psychology practices',
 
       'final.eyebrow': 'Let’s talk',
       'final.title': 'Which task would you like to <em>never do again?</em>',

@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=7">
+<link rel="stylesheet" href="css/styles.css?v=8">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -143,9 +143,19 @@
     <div class="wrap">
       <span class="eyebrow rv" data-i18n="cat.eyebrow">Soluciones</span>
       <h2 class="rv d1" data-i18n="cat.title">Elegí el problema. <em>Nosotros lo resolvemos.</em></h2>
-      <p class="sec-lead rv d2" data-i18n="home.sol.lead">Las tres soluciones que más cambian el día a día de una PyME. Y hay más, para cada rubro.</p>
+      <p class="sec-lead rv d2" data-i18n="home.sol.lead">Nuestra solución estrella y las tres que más cambian el día a día de una PyME. Y hay más, para cada rubro.</p>
 
       <div class="cards" id="cards" data-spotlight>
+        <article class="card sol-star rv"><div class="card-in">
+          <div class="star-copy">
+            <div class="sol-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5a3 3 0 0 0-5.8-1A3.2 3.2 0 0 0 4 9.6a3.6 3.6 0 0 0 .6 6A3.4 3.4 0 0 0 8 20.5a3.2 3.2 0 0 0 4-3Z"/><path d="M12 5.5a3 3 0 0 1 5.8-1A3.2 3.2 0 0 1 20 9.6a3.6 3.6 0 0 1-.6 6 3.4 3.4 0 0 1-3.4 4.9 3.2 3.2 0 0 1-4-3Z"/></svg></div><span class="star-badge" data-i18n="sol.cerebro.badge">Solución estrella</span></div>
+            <p class="problem" data-i18n="sol.cerebro.problem">“La información está, pero nadie sabe dónde. Y siempre hay que preguntarle a la misma persona.”</p>
+            <h3 data-i18n="sol.cerebro.title">El segundo cerebro de tu empresa</h3>
+            <p data-i18n="sol.cerebro.short">Un asistente con IA que conoce la información de tu empresa. Le preguntás lo que necesitás y te responde al instante.</p>
+            <a href="soluciones/#cerebro" class="more"><span data-i18n="card.more">Ver cómo funciona</span> <span class="arr">→</span></a>
+          </div>
+          <div class="star-chat"><div class="star-q" data-i18n="sol.cerebro.q1">¿Qué condiciones de pago acordamos con el proveedor de insumos?</div><div class="star-a"><span data-i18n="sol.cerebro.a1">Pago a 30 días, con 5% de descuento si se abona antes del día 10.</span><small data-i18n="sol.cerebro.src">Fuente: Acuerdo comercial.pdf, pág. 2</small></div><div class="star-q" data-i18n="sol.cerebro.q2">¿Y cuánto le compramos este año?</div><p class="star-note" data-i18n="sol.cerebro.note">Ejemplo ilustrativo.</p></div>
+        </div></article>
         <article class="card rv"><div class="card-in">
           <button type="button" class="sol-video" data-sol-video="assets/video/sol/turnos.mp4" data-i18n-attr="aria-label:solvideo.play" aria-label="Ver el video"><img src="assets/video/sol/turnos.jpg" alt="" loading="lazy" width="960" height="540"><span class="video-play-pill"><span class="video-play-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="video-play-label"><span data-i18n="solvideo.cta">Mirá cómo funciona</span> <span class="video-dur">0:24</span></span></span></button>
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></svg></div>
@@ -217,11 +227,11 @@
     </div>
   </section>
 
-  <!-- TESTIMONIO -->
+  <!-- EJEMPLO DE USO (texto propio, no es un testimonio) -->
   <section class="block" style="padding-top:40px">
     <div class="wrap quote rv">
-      <blockquote data-i18n="quote.text">“Antes pasábamos las mañanas confirmando turnos por teléfono. <span>Ahora el sistema lo hace solo y nosotros atendemos pacientes.</span>”</blockquote>
-      <cite data-i18n="quote.cite">Testimonio de ejemplo · Consultorio de psicología</cite>
+      <p class="statement" data-i18n="quote.text">Las confirmaciones de turnos se hacen solas. <span>Vos te dedicás a atender pacientes.</span></p>
+      <p class="for" data-i18n="quote.cite">Para consultorios de psicología</p>
     </div>
   </section>
 
@@ -284,8 +294,8 @@
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/i18n.js?v=7"></script>
-<script src="js/solutions-i18n.js?v=6"></script>
+<script src="js/i18n.js?v=8"></script>
+<script src="js/solutions-i18n.js?v=8"></script>
 <script src="js/modal.js?v=5"></script>
 <script src="js/form.js?v=6"></script>
 <script src="js/page.js?v=7"></script>
