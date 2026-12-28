@@ -65,7 +65,7 @@
     const v = vbox.querySelector('video');
     v.pause(); v.removeAttribute('src'); v.load();
     vbox.classList.remove('open');
-    setTimeout(() => { vbox.hidden = true; }, 250);
+    vbox._hide = setTimeout(() => { vbox.hidden = true; }, 250);
     if (vbox._from) vbox._from.focus();
   }
   function openVideo(btn){
@@ -84,6 +84,7 @@
     v.poster = btn.querySelector('img').src;
     v.src = btn.dataset.solVideo;
     vbox._from = btn;
+    clearTimeout(vbox._hide); // si se abre otro video mientras el anterior termina de cerrarse
     vbox.hidden = false;
     requestAnimationFrame(() => vbox.classList.add('open'));
     vbox.querySelector('.vbox-x').focus();

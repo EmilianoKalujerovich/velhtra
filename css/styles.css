@@ -504,6 +504,7 @@ body.modal-open{overflow:hidden}
 .cards:not(.cols-2) .sol-video .video-play-btn::before{inset:-5px}
 .cards:not(.cols-2) .sol-video .video-play-label{font-size:13px}
 .vbox{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:rgba(3,4,10,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .25s}
+.vbox[hidden]{display:none}
 .vbox.open{opacity:1}
 .vbox-in{position:relative;width:min(1100px,100%)}
 .vbox video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#05060f;border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 120px -40px rgba(124,92,255,.6)}
