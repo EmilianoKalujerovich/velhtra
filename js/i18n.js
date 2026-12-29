@@ -86,6 +86,18 @@
       'solvideo.close': 'Cerrar video',
 
 
+      'clients.eyebrow': 'Clientes',
+      'clients.title': 'Empresas que <em>confiaron en nosotros.</em>',
+      'clients.quote.1': '“Capacitaron a nuestros equipos en bases de datos y tableros para analizar eventos y fallas eléctricas. <strong>Un análisis que antes demoraba entre 2 y 6 horas, hoy lo tenemos en tiempo real.</strong>',
+      'clients.quote.2': 'Además, desarrollaron con nosotros el SCADA local que se va a usar de ahora en más en todas las Estaciones de Rebaje del distribuidor eléctrico en Santa Fe. Eso nos permitió <strong>mantener nuestra marca dentro del cliente y ser parte como su socio tecnológico.</strong>”',
+      'clients.role': 'Gerente de Bottino Ingeniería',
+      'clients.fact.1.before': 'De 2 a 6 horas',
+      'clients.fact.1.value': 'Tiempo real',
+      'clients.fact.1.text': 'Lo que demora hoy un análisis de falla eléctrica.',
+      'clients.fact.2.before': 'Desarrollo conjunto',
+      'clients.fact.2.value': 'SCADA local',
+      'clients.fact.2.text': 'Para todas las Estaciones de Rebaje del distribuidor eléctrico en Santa Fe.',
+
       'tech.eyebrow': 'Tecnologías',
       'tech.title': 'Nos conectamos <em>con lo que ya usás.</em>',
       'tech.lead': 'Trabajamos con las plataformas y herramientas líderes de la industria, y sumamos la que tu negocio necesite.',
@@ -234,6 +246,18 @@
       'solvideo.play': 'Watch this solution’s video',
       'solvideo.close': 'Close video',
 
+
+      'clients.eyebrow': 'Clients',
+      'clients.title': 'Companies that <em>trusted us.</em>',
+      'clients.quote.1': '“They trained our teams in databases and dashboards to analyze electrical events and faults. <strong>An analysis that used to take 2 to 6 hours is now available in real time.</strong>',
+      'clients.quote.2': 'They also worked with us to develop the local SCADA that will be used from now on in every step-down substation of the electricity distributor in Santa Fe. That allowed us to <strong>keep our brand inside the client and take part as its technology partner.</strong>”',
+      'clients.role': 'Manager, Bottino Ingeniería',
+      'clients.fact.1.before': 'From 2 to 6 hours',
+      'clients.fact.1.value': 'Real time',
+      'clients.fact.1.text': 'What an electrical fault analysis takes today.',
+      'clients.fact.2.before': 'Built together',
+      'clients.fact.2.value': 'Local SCADA',
+      'clients.fact.2.text': 'For every step-down substation of the electricity distributor in Santa Fe.',
 
       'tech.eyebrow': 'Technologies',
       'tech.title': 'We connect <em>with what you already use.</em>',

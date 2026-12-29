@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=11">
+<link rel="stylesheet" href="css/styles.css?v=12">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -137,6 +137,39 @@
         </button>
       </div>
       <p class="video-note" data-i18n="video.note"></p>
+    </div>
+  </section>
+
+  <!-- CLIENTES: para sumar una empresa, agregar un <li> en .client-logos -->
+  <section class="block" id="clientes" style="padding-top:40px">
+    <div class="wrap">
+      <span class="eyebrow rv" data-i18n="clients.eyebrow">Clientes</span>
+      <h2 class="rv d1" data-i18n="clients.title">Empresas que <em>confiaron en nosotros.</em></h2>
+      <ul class="client-logos rv d2">
+        <li><a href="https://desarrollo-ing.github.io/bottino-ingenieria/" target="_blank" rel="noopener"><img src="assets/clientes/bottino.svg" alt="" width="71" height="52"><span>Bottino<br>Ingeniería</span></a></li>
+        <li><a href="https://www.lakaut.com.ar/" target="_blank" rel="noopener"><img src="assets/clientes/lakaut.svg" alt="Lakaut" width="172" height="52"></a></li>
+      </ul>
+      <figure class="testimonial rv">
+        <div class="testimonial-main">
+          <blockquote>
+            <p data-i18n="clients.quote.1">“Capacitaron a nuestros equipos en bases de datos y tableros para analizar eventos y fallas eléctricas. <strong>Un análisis que antes demoraba entre 2 y 6 horas, hoy lo tenemos en tiempo real.</strong></p>
+            <p data-i18n="clients.quote.2">Además, desarrollaron con nosotros el SCADA local que se va a usar de ahora en más en todas las Estaciones de Rebaje del distribuidor eléctrico en Santa Fe. Eso nos permitió <strong>mantener nuestra marca dentro del cliente y ser parte como su socio tecnológico.</strong>”</p>
+          </blockquote>
+          <figcaption><b>Ezequiel Bottino</b><span data-i18n="clients.role">Gerente de Bottino Ingeniería</span></figcaption>
+        </div>
+        <div class="client-facts">
+          <div class="client-fact">
+            <p class="before" data-i18n="clients.fact.1.before">De 2 a 6 horas</p>
+            <p class="value" data-i18n="clients.fact.1.value">Tiempo real</p>
+            <p data-i18n="clients.fact.1.text">Lo que demora hoy un análisis de falla eléctrica.</p>
+          </div>
+          <div class="client-fact">
+            <p class="before" data-i18n="clients.fact.2.before">Desarrollo conjunto</p>
+            <p class="value" data-i18n="clients.fact.2.value">SCADA local</p>
+            <p data-i18n="clients.fact.2.text">Para todas las Estaciones de Rebaje del distribuidor eléctrico en Santa Fe.</p>
+          </div>
+        </div>
+      </figure>
     </div>
   </section>
 
@@ -353,7 +386,7 @@
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/i18n.js?v=11"></script>
+<script src="js/i18n.js?v=12"></script>
 <script src="js/solutions-i18n.js?v=8"></script>
 <script src="js/modal.js?v=5"></script>
 <script src="js/form.js?v=6"></script>

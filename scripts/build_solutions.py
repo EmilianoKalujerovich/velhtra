@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://velhtra.com/'
-ASSET_V = '11'
+ASSET_V = '12'
 # Soluciones con video (fuente: velhtra-video-presentation, Sol*.tsx). Duración que muestra el botón.
 VIDEOS = {'consultas': '0:26', 'turnos': '0:24', 'cobranzas': '0:24'}
 
