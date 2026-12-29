@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=12">
+<link rel="stylesheet" href="css/styles.css?v=13">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -140,36 +140,64 @@
     </div>
   </section>
 
-  <!-- CLIENTES: para sumar una empresa, agregar un <li> en .client-logos -->
+  <!-- CLIENTES: cada <article> es una historia; las escenas animadas están en js/clients.js -->
   <section class="block" id="clientes" style="padding-top:40px">
     <div class="wrap">
-      <span class="eyebrow rv" data-i18n="clients.eyebrow">Clientes</span>
-      <h2 class="rv d1" data-i18n="clients.title">Empresas que <em>confiaron en nosotros.</em></h2>
-      <ul class="client-logos rv d2">
-        <li><a href="https://desarrollo-ing.github.io/bottino-ingenieria/" target="_blank" rel="noopener"><img src="assets/clientes/bottino.svg" alt="" width="71" height="52"><span>Bottino<br>Ingeniería</span></a></li>
-        <li><a href="https://www.lakaut.com.ar/" target="_blank" rel="noopener"><img src="assets/clientes/lakaut.svg" alt="Lakaut" width="172" height="52"></a></li>
-      </ul>
-      <figure class="testimonial rv">
-        <div class="testimonial-main">
-          <blockquote>
-            <p data-i18n="clients.quote.1">“Capacitaron a nuestros equipos en bases de datos y tableros para analizar eventos y fallas eléctricas. <strong>Un análisis que antes demoraba entre 2 y 6 horas, hoy lo tenemos en tiempo real.</strong></p>
-            <p data-i18n="clients.quote.2">Además, desarrollaron con nosotros el SCADA local que se va a usar de ahora en más en todas las Estaciones de Rebaje del distribuidor eléctrico en Santa Fe. Eso nos permitió <strong>mantener nuestra marca dentro del cliente y ser parte como su socio tecnológico.</strong>”</p>
-          </blockquote>
-          <figcaption><b>Ezequiel Bottino</b><span data-i18n="clients.role">Gerente de Bottino Ingeniería</span></figcaption>
+      <div class="cl-head">
+        <div>
+          <span class="eyebrow rv" data-i18n="clients.eyebrow">Clientes</span>
+          <h2 class="rv d1" data-i18n="clients.title">Empresas que <em>confiaron en nosotros.</em></h2>
         </div>
-        <div class="client-facts">
-          <div class="client-fact">
-            <p class="before" data-i18n="clients.fact.1.before">De 2 a 6 horas</p>
-            <p class="value" data-i18n="clients.fact.1.value">Tiempo real</p>
-            <p data-i18n="clients.fact.1.text">Lo que demora hoy un análisis de falla eléctrica.</p>
-          </div>
-          <div class="client-fact">
-            <p class="before" data-i18n="clients.fact.2.before">Desarrollo conjunto</p>
-            <p class="value" data-i18n="clients.fact.2.value">SCADA local</p>
-            <p data-i18n="clients.fact.2.text">Para todas las Estaciones de Rebaje del distribuidor eléctrico en Santa Fe.</p>
-          </div>
+        <div class="cl-logos rv d2">
+          <button type="button" class="cl-brand on" data-client="bottino"><img src="assets/clientes/bottino.svg" alt="" width="55" height="40"><b>Bottino<br>Ingeniería</b></button>
+          <button type="button" class="cl-brand" data-client="lakaut"><img src="assets/clientes/lakaut.svg" alt="Lakaut" width="132" height="40"></button>
         </div>
-      </figure>
+      </div>
+      <div class="cl-stage rv" id="clientStage">
+        <article class="cl-panel on" data-client="bottino" data-scene="fault">
+          <div class="cl-in">
+            <canvas aria-hidden="true"></canvas>
+            <div class="cl-mini" aria-hidden="true"><span class="cl-brand"><img src="assets/clientes/bottino.svg" alt="" width="55" height="40"><b>Bottino<br>Ingeniería</b></span><span class="cl-mini-v" data-i18n="clients.1.value">Tiempo real</span></div>
+            <div class="cl-body">
+              <p class="cl-before" data-i18n="clients.1.before"><s>2 a 6 horas</s> por análisis de falla</p>
+              <h3 data-i18n="clients.1.value">Tiempo real</h3>
+              <blockquote data-i18n="clients.1.quote">“Capacitaron a nuestros equipos en bases de datos y tableros para analizar eventos y fallas eléctricas. <strong>Un análisis que antes demoraba entre 2 y 6 horas, hoy lo tenemos en tiempo real.</strong>”</blockquote>
+              <div class="cl-sign"><a class="cl-brand" href="https://desarrollo-ing.github.io/bottino-ingenieria/" target="_blank" rel="noopener"><img src="assets/clientes/bottino.svg" alt="Bottino Ingeniería" width="55" height="40"></a><p class="cl-who"><b>Ezequiel Bottino</b><span data-i18n="clients.role">Gerente de Bottino Ingeniería</span></p></div>
+            </div>
+          </div>
+          <button type="button" class="cl-open" aria-expanded="true"><span class="cl-sr">Bottino: <span data-i18n="clients.open">Ver historia</span></span></button>
+          <i class="cl-bar"></i>
+        </article>
+        <article class="cl-panel" data-client="bottino" data-scene="scada">
+          <div class="cl-in">
+            <canvas aria-hidden="true"></canvas>
+            <div class="cl-mini" aria-hidden="true"><span class="cl-brand"><img src="assets/clientes/bottino.svg" alt="" width="55" height="40"><b>Bottino<br>Ingeniería</b></span><span class="cl-mini-v" data-i18n="clients.2.value">SCADA local</span></div>
+            <div class="cl-body">
+              <p class="cl-before" data-i18n="clients.2.before">Estaciones de Rebaje · Santa Fe</p>
+              <h3 data-i18n="clients.2.value">SCADA local</h3>
+              <blockquote data-i18n="clients.2.quote">“Desarrollaron con nosotros el SCADA local que se va a usar de ahora en más en todas las Estaciones de Rebaje del distribuidor eléctrico en Santa Fe. Eso nos permitió <strong>mantener nuestra marca dentro del cliente y ser parte como su socio tecnológico.</strong>”</blockquote>
+              <div class="cl-sign"><a class="cl-brand" href="https://desarrollo-ing.github.io/bottino-ingenieria/" target="_blank" rel="noopener"><img src="assets/clientes/bottino.svg" alt="Bottino Ingeniería" width="55" height="40"></a><p class="cl-who"><b>Ezequiel Bottino</b><span data-i18n="clients.role">Gerente de Bottino Ingeniería</span></p></div>
+            </div>
+          </div>
+          <button type="button" class="cl-open" aria-expanded="false"><span class="cl-sr">Bottino: <span data-i18n="clients.open">Ver historia</span></span></button>
+          <i class="cl-bar"></i>
+        </article>
+        <article class="cl-panel" data-client="lakaut" data-scene="globe">
+          <div class="cl-in">
+            <canvas aria-hidden="true"></canvas>
+            <div class="cl-mini" aria-hidden="true"><span class="cl-brand"><img src="assets/clientes/lakaut.svg" alt="" width="132" height="40"></span><span class="cl-mini-v" data-i18n="clients.3.value">Confía en Velhtra</span></div>
+            <div class="cl-body">
+              <p class="cl-before" data-i18n="clients.3.before">Comercio exterior y firma digital</p>
+              <h3 data-i18n="clients.3.value">Confía en Velhtra</h3>
+              <p class="cl-soon" data-i18n="clients.3.quote">Muy pronto, su historia contada en primera persona.</p>
+              <div class="cl-sign"><a class="cl-brand" href="https://www.lakaut.com.ar/" target="_blank" rel="noopener"><img src="assets/clientes/lakaut.svg" alt="Lakaut" width="132" height="40"></a></div>
+            </div>
+          </div>
+          <button type="button" class="cl-open" aria-expanded="false"><span class="cl-sr">Lakaut: <span data-i18n="clients.open">Ver historia</span></span></button>
+          <i class="cl-bar"></i>
+        </article>
+      </div>
+      <button type="button" class="cl-pause" id="clientPause" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="clients.pause">Pausar animación</span></button>
     </div>
   </section>
 
@@ -386,11 +414,12 @@
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/i18n.js?v=12"></script>
+<script src="js/i18n.js?v=13"></script>
 <script src="js/solutions-i18n.js?v=8"></script>
 <script src="js/modal.js?v=5"></script>
 <script src="js/form.js?v=6"></script>
 <script src="js/page.js?v=10"></script>
+<script src="js/clients.js?v=1"></script>
 <script src="js/main.js?v=6"></script>
 </body>
 </html>
